@@ -22,15 +22,16 @@ Excused:
 * Varia
 
 ## Status work
-* Arbeiten am Codegenerator für AT 
-* Merge in Master noch offen -> Bis Ende August spätestens Pull Request verarbeitet
-* Arbeiten im Bereich ch-emed
+* WG Pages moved to the [new places](https://github.com/project-husky/project-husky.github.io/wiki/Working-Group-HUSKY) as discussed last time 
+* Work on the codegenerator for AT 
+* Merge in Master still open -> end of august pull request should be done.
+* Some work done on ch-emed
 
 ## Varia
-* Am Swiss eHealth Forum wurde das Projekt kurz vorgestellt
-* Während dem IHE Connectathon , EPD Projectathon, eHealthSummit in Montreux im September wird das Projekt auch vorgestellt.
-* Infoanlass eHealth Suisse zur tiefen Integration ins EPD - Husky wird evtl. auch miterwähnt.
-* Award: noch keine Rückmeldung eingetroffen.
+* At the Swiss eHealth Forum the project was presented in a short session
+* During the IHE Connectathon , EPD Projectathon and the eHealthSummit in Montreux in September the project HUSKY will be presented.
+* Infosession in planning by eHealth Suisse for deep integration into Swiss EPR - Husky will also be anounced.
+* Award: no feedback received from the commitee.
 
 
 next meeting september, 6th 2022.
