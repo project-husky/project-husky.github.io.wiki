@@ -29,4 +29,4 @@ Excused:
 
 ## Varia
 
-next meeting july, 5th 2022.
+next meeting september, 6th 2022.
