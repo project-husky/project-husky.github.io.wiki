@@ -8,7 +8,7 @@
 * Carole Kaiser (eHealth Suisse)
 * Nikola Tanjga (ELGA)
 * Oliver Egger (ahdis ag)
-* Dmytro Rud (IPF Developer, ahdis ag)
+* Dmytro Rud (IPF Developer, adesso)
 * Roeland Luykx (RALY GmbH)
 * Tanja Reiterer (et-innovations)
 
