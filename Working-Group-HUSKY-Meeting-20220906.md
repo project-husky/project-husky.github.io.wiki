@@ -1,0 +1,43 @@
+# Meeting Workgroup Husky (September 6th, 2022, 08:00-09:00)
+
+## Access:
+[Google Meet](https://meet.google.com/cpd-kuzu-rgs)
+
+## Presence:
+* Anna Jungwirth (et-innovations)
+* Carole Kaiser (eHealth Suisse)
+* Nikola Tanjga (ELGA)
+* Oliver Egger (ahdis ag)
+* Dmytro Rud (IPF Developer, adesso)
+* Roeland Luykx (RALY GmbH)
+* Tanja Reiterer (et-innovations)
+* Quentin Ligier (HUG)
+* Martin Smock (eHealth Suisse)
+* Christoph Knöpfel (IHE Suisse)
+
+Excused:
+
+## Agenda
+* Maven repo
+* HUSKY Release
+* Problems Eclipse/IntelliJ IDE's
+* Issues
+
+## Diskussion
+
+### Maven Repository
+* Is there somebody who can offer a maven repo service?
+* Official Maven Central has some requirement: 
+  [Guide to uploading artifacts to the Central Repository](https://maven.apache.org/repository/guide-central-repository-upload.html)
+
+### HUSKY Release
+* Release can be build as soon as we have a maven repo.
+
+### Problems Eclipse/IntelliJ IDE's
+* In the IDE's we have some problems with the project as of java version >11. multiple package definitions on dependencies
+*
+
+### Issues
+[Issue List](https://github.com/project-husky/husky/issues)
+
+
