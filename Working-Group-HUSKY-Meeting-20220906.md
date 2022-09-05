@@ -22,6 +22,7 @@ Excused:
 * HUSKY Release
 * Problems Eclipse/IntelliJ IDE's
 * Issues
+* Info interoperability-award-2022
 
 ## Diskussion
 
@@ -40,4 +41,6 @@ Excused:
 ### Issues
 [Issue List](https://github.com/project-husky/husky/issues)
 
-
+### Interoperability-award-2022
+* HUSKY is one of the 13 chosen projects, voting until 30.09.2022!
+[Vote!](https://www.x-ehealth.eu/interoperability-award-2022/)
