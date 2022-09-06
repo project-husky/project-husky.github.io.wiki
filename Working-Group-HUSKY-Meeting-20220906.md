@@ -32,8 +32,16 @@ Excused:
 * Official Maven Central has some requirement: 
   [Guide to uploading artifacts to the Central Repository](https://maven.apache.org/repository/guide-central-repository-upload.html)
 
+et-innovations will look internally. 
+RL will look with IHE Suisse for the domain.
+
 ### HUSKY Release
 * Release can be build as soon as we have a maven repo.
+
+Release Date: When should be a release available. 
+* eHealthSuisse/Impfmodul should have a release until beginning of november 2022
+* AT needs also a release for their CDA stuff. november / end of year would be good.
+
 
 ### Problems Eclipse/IntelliJ IDE's
 * In the IDE's we have some problems with the project as of java version >9. multiple package definitions on dependencies
