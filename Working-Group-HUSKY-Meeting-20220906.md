@@ -35,8 +35,10 @@ Excused:
 * Release can be build as soon as we have a maven repo.
 
 ### Problems Eclipse/IntelliJ IDE's
-* In the IDE's we have some problems with the project as of java version >11. multiple package definitions on dependencies
-*
+* In the IDE's we have some problems with the project as of java version >9. multiple package definitions on dependencies
+* Problem is solved with exclusions of packages defining same namespaces.
+
+Please follow the [development guidelines](https://github.com/project-husky/husky/blob/master/docs/Development.md) to avoid some problems in the future.
 
 ### Issues
 [Issue List](https://github.com/project-husky/husky/issues)
