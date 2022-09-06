@@ -4,7 +4,6 @@
 [Google Meet](https://meet.google.com/cpd-kuzu-rgs)
 
 ## Presence:
-* Anna Jungwirth (et-innovations)
 * Carole Kaiser (eHealth Suisse)
 * Nikola Tanjga (ELGA)
 * Oliver Egger (ahdis ag)
@@ -13,9 +12,11 @@
 * Tanja Reiterer (et-innovations)
 * Quentin Ligier (HUG)
 * Martin Smock (eHealth Suisse)
-* Christoph Knöpfel (IHE Suisse)
 
 Excused:
+* Anna Jungwirth (et-innovations)
+* Christoph Knöpfel (IHE Suisse)
+
 
 ## Agenda
 * Maven repo
