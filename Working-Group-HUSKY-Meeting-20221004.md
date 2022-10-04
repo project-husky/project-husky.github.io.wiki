@@ -9,14 +9,13 @@
 * Oliver Egger (ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
 * Roeland Luykx (RALY GmbH)
-* Tanja Reiterer (et-innovations)
 * Quentin Ligier (HUG)
-* Martin Smock (eHealth Suisse)
 * Anna Jungwirth (et-innovations)
-* Christoph Knöpfel (IHE Suisse)
+* Tanja Reiterer (et-innovations)
 
 ## Excused:
-
+* Christoph Knöpfel (IHE Suisse)
+* Martin Smock (eHealth Suisse)
 
 
 ## Agenda
@@ -24,12 +23,15 @@
 * Change of package names
 * How To Do
 * Info interoperability-award-2022
+* Integration Tests
 * Issues
 
 ## Discussion
 
 ### Maven Repository (et-innovations)
-Status ? 
+Work is in progress to set up the repository. Is not yet ready to use. archiva.et-innovations.org
+It should be finished by end of week 40.
+
 
 ### Change of package names
 
@@ -38,15 +40,16 @@ Therefor we have to **migrate** our packages from org.husky to org.projecthusky.
 This has to be done before we make the first release.
 
 ### How To Do
-
 A reworked how to do (build, develop, ...) is available under [Installation.md](https://github.com/project-husky/husky/blob/doc/48-new-howtodo/docs/Installation.md)
 
 ### Info interoperability-award-2022
+Public voting is closed. The winner will be announced at [2nd X-eHealth Innovation Day](https://www.x-ehealth.eu/2nd-xehealth-innovation-day/) on October 26th, 2022.
 
-Public voting is closed. The winner will be anounced at [2nd X-eHealth Innovation Day](https://www.x-ehealth.eu/2nd-xehealth-innovation-day/) on Oktober 26th, 2022.
+### Integration Tests
+Moving integration tests to a separate project to avoid problems with building and availability of external resources (i.e. endpoints)
 
 ### Issues
 [Issue overview](https://github.com/project-husky/husky/issues)
 
-
-
+## Varia
+eHS is planning a contribution for rework of the convenience API. Idea: more unique pattern over all transactions/modules
