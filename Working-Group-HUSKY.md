@@ -17,7 +17,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * [July 5th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20220705)
 * August 2nd, 2022 (08:00-09:00 CEST): Canceled due to summer break
 * [September 6th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20220906)
-* October 4th, 2022 (08:00-09:00 CEST)
+* [October 4th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20221004)
 * November 1st, 2022 (08:00-09:00 CET)
 * December 6th, 2022 (08:00-09:00 CET)
 
