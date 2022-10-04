@@ -37,7 +37,7 @@ This has to be done before we make the first release.
 
 ### How To Do
 
-A reworked how to do (build, develop, ...) is available under 
+A reworked how to do (build, develop, ...) is available under [Installation.md](https://github.com/project-husky/husky/blob/doc/48-new-howtodo/docs/Installation.md)
 
 ### Info interoperability-award-2022
 
