@@ -15,7 +15,8 @@
 * Anna Jungwirth (et-innovations)
 * Christoph Knöpfel (IHE Suisse)
 
-Excused:
+## Excused:
+
 
 
 ## Agenda
@@ -23,6 +24,7 @@ Excused:
 * Change of package names
 * How To Do
 * Info interoperability-award-2022
+* Issues
 
 ## Discussion
 
@@ -43,7 +45,8 @@ A reworked how to do (build, develop, ...) is available under [Installation.md](
 
 Public voting is closed. The winner will be anounced at [2nd X-eHealth Innovation Day](https://www.x-ehealth.eu/2nd-xehealth-innovation-day/) on Oktober 26th, 2022.
 
-
+### Issues
+[Issue overview](https://github.com/project-husky/husky/issues)
 
 
 
