@@ -52,4 +52,5 @@ Moving integration tests to a separate project to avoid problems with building a
 [Issue overview](https://github.com/project-husky/husky/issues)
 
 ## Varia
-eHS is planning a contribution for rework of the convenience API. Idea: more unique pattern over all transactions/modules
+* eHS is planning a contribution for rework of the convenience API. Idea: more unique pattern over all transactions/modules
+* During IHE Connectathon in Montreux we had contact with people from France, Canada and the Netherlands with interest in the project. But until now there was no further contact.
