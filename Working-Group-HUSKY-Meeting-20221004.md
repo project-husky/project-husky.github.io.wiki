@@ -31,8 +31,8 @@ Status ?
 
 ### Change of package names
 
-Today we have org.husky as package base. the corresponding internet domain husky.org is not free. To be able to put our jars on maven central, we need to have a domain owning by IHE Suisse. We where able to register _projecthusky.org_.
-Therefor we have to migrate our packages from org.husky to org.projecthusky.
+Today we have **org.husky** as package base. The corresponding internet domain husky.org is **NOT** free and available. To be able to put our jar's on maven central, we need to have a domain owning by IHE Suisse. We where able to register **projecthusky.org**.
+Therefor we have to **migrate** our packages from org.husky to org.projecthusky.
 This has to be done before we make the first release.
 
 ### How To Do
