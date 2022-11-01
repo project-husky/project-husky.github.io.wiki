@@ -5,17 +5,18 @@
 
 ## Presence:
 * Carole Kaiser (eHealth Suisse)
-* Nikola Tanjga (ELGA)
 * Dmytro Rud (IPF Developer, adesso)
 * Roeland Luykx (RALY GmbH)
 * Quentin Ligier (HUG)
-* Anna Jungwirth (et-innovations)
-* Martin Smock (eHealth Suisse)
 * Tanja Reiterer (et-innovations)
+* Michaela Ziegler (ahdis ag)
 
 ## Excused:
 * Oliver Egger (ahdis ag)
 * Christoph Knöpfel (IHE Suisse)
+* Anna Jungwirth (et-innovations)
+* Nikola Tanjga (ELGA)
+* Martin Smock (eHealth Suisse)
 
 
 ## Agenda
@@ -31,7 +32,6 @@
 ### Maven Repository (et-innovations)
 Work is in progress to set up the repository. Is not yet ready to use. archiva.et-innovations.org
 
-
 ### Change of package names
 The packages are renamed. Tnx to Quentin for the work.
 
@@ -44,5 +44,7 @@ Work still open
 
 ### Issues
 [Issue overview](https://github.com/project-husky/husky/issues)
+CDA-EMED is removed. new EMED stuff with FHIR is done in a seperate branch.
 
 ## Varia
+First release will be done by end of this week (November 4th, 2022)
