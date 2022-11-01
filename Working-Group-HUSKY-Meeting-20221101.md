@@ -10,13 +10,13 @@
 * Quentin Ligier (HUG)
 * Tanja Reiterer (et-innovations)
 * Michaela Ziegler (ahdis ag)
+* Martin Smock (eHealth Suisse)
 
 ## Excused:
 * Oliver Egger (ahdis ag)
 * Christoph Knöpfel (IHE Suisse)
 * Anna Jungwirth (et-innovations)
 * Nikola Tanjga (ELGA)
-* Martin Smock (eHealth Suisse)
 
 
 ## Agenda
