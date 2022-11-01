@@ -44,6 +44,7 @@ Work still open
 
 ### Issues
 [Issue overview](https://github.com/project-husky/husky/issues)
+
 CDA-EMED is removed. new EMED stuff with FHIR is done in a seperate branch.
 
 ## Varia
