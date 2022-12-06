@@ -6,18 +6,16 @@
 ## Presence:
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
-* Roeland Luykx (RALY GmbH)
 * Quentin Ligier (HUG)
-* Tanja Reiterer (et-innovations)
-* Michaela Ziegler (ahdis ag)
 * Oliver Egger (ahdis ag)
-* Christoph Knöpfel (IHE Suisse)
-* Anna Jungwirth (et-innovations)
 * Nikola Tanjga (ELGA)
+* Roeland Luykx (RALY GmbH)
 
 ## Excused:
+* Tanja Reiterer (et-innovations)
+* Anna Jungwirth (et-innovations)
 * Martin Smock (eHealth Suisse)
-
+* Christoph Knöpfel (IHE Suisse)
 
 ## Agenda
 * Release
@@ -32,6 +30,9 @@ The publishing on the maven central repository is still open.
 
 ### Issues
 [Issue overview](https://github.com/project-husky/husky/issues)
+* Not a lot is done on the issues.
+* Work in progress in EMED
+* Metadata update for EPD data has to be done [Issue 45](https://github.com/project-husky/husky/issues/45)
 
 ## Varia
 
