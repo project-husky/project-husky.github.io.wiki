@@ -35,4 +35,4 @@ The publishing on the maven central repository is still open.
 * Metadata update for EPD data has to be done [Issue 45](https://github.com/project-husky/husky/issues/45)
 
 ## Varia
-
+* ELGA will bring their work into a Fork of Husky in 2023 (rejoining)
