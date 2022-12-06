@@ -11,7 +11,7 @@ and will do the general coordination.
 If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.ch](mailto:husky@ihe-suisse.ch) to get in contact.
 
 ## Meetings
-
+### 2022
 * [May 16th, 2022 (08:30-10:00 CEST): WG Kick-Off](Working-Group-HUSKY-Meeting-20220516)
 * [June 7th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20220607)
 * [July 5th, 2022 (08:00-09:00 CEST)](Working-Group-HUSKY-Meeting-20220705)
@@ -21,6 +21,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * [November 1st, 2022 (08:00-09:00 CET)](Working-Group-HUSKY-Meeting-20221101)
 * [December 6th, 2022 (08:00-09:00 CET)](Working-Group-HUSKY-Meeting-20221206)
 
+### 2023
 * January 3rd, 2023 (08:00-09:00 CET): Canceled
 * February 7th, 2023 (08:00-09:00 CET)
 * March 7th, 2023 (08:00-09:00 CET)
