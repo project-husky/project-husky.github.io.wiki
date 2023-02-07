@@ -31,6 +31,7 @@ There are some things to organize and configured to be able to push releases to 
 * Jira account
 * Project open request
 * Maven config
+
 This steps will be organized and realized in the next weeks.
 
 ### Work in Progress
