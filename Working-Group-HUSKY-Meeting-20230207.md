@@ -4,10 +4,19 @@
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
 
 ## Presence:
-* 
+* Carole Kaiser (eHealth Suisse)
+* Quentin Ligier (HUG)
+* Nikola Tanjga (ELGA)
+* Roeland Luykx (RALY GmbH)
+* Tanja Reiterer (et-innovations)
+* Anna Jungwirth (et-innovations)
+* Christoph Knöpfel (IHE Suisse)
 
 ## Excused:
-* 
+* Martin Smock (eHealth Suisse)
+* Oliver Egger (ahdis ag)
+* Dmytro Rud (IPF Developer, adesso)
+
 
 ## Agenda
 * Maven Repository
@@ -26,10 +35,11 @@ This steps will be organized and realized in the next weeks.
 
 ### Work in Progress
 * What is actually in work?
-* 
+  * e-medication and conversion xds - mhd (quentin)
 
 ### API Refactoring
-Is there already some concept work done for this?
+* eHealth Suisse started with the work and will be able to present more in march.
 
 ### Varia
-* 
+* IHE Suisse has connection to perigon (spitex) to include husky as connector to EPR
+
