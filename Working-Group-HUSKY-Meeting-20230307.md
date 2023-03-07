@@ -42,5 +42,5 @@ No progress made. Organization of the DNS is on the way.
 * Postponed by eHealth Suisse to april.
 
 ### Varia
-* 
+* March 30th, 2023, Jahrestagung of IHE Suisse and HL7 Switzerland
 
