@@ -1,4 +1,4 @@
-# Meeting Workgroup Husky (March 7th, 2023, 08:00-09:00 CET)
+# Meeting Workgroup Husky (March 7th, 2023, 08:00-08:30 CET)
 
 ## Access:
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
