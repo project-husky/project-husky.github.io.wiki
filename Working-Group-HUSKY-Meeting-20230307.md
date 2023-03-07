@@ -10,13 +10,12 @@
 * Roeland Luykx (RALY GmbH)
 * Tanja Reiterer (et-innovations)
 * Anna Jungwirth (et-innovations)
-* Christoph Knöpfel (IHE Suisse)
-* Martin Smock (eHealth Suisse)
 * Oliver Egger (ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
 
 ## Excused:
-* 
+* Martin Smock (eHealth Suisse)
+* Christoph Knöpfel (IHE Suisse)
 
 ## Agenda
 * Maven Repository
