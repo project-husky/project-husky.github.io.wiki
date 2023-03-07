@@ -13,17 +13,17 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 ## Meetings
 ### 2023
 * January 3rd, 2023 (08:00-09:00 CET): Canceled
-* [February 7th, 2023 (08:00-09:00 CET)](Working-Group-HUSKY-Meeting-20230207)
-* [March 7th, 2023 (08:00-09:00 CET)](Working-Group-HUSKY-Meeting-20230307)
-* April 4th, 2023 (08:00-09:00 CEST)
-* May 9th, 2023 (08:00-09:00 CEST)
-* June 6th, 2023 (08:00-09:00 CEST)
-* July 4th, 2023 (08:00-09:00 CEST)
-* August 1st, 2023 (08:00-09:00 CEST): Canceled due to summer break/national holiday
-* September 5th, 2023 (08:00-09:00 CEST)
-* October 3rd, 2023 (08:00-09:00 CEST)
-* November 7th, 2023 (08:00-09:00 CET)
-* December 5th, 2023 (08:00-09:00 CET)
+* [February 7th, 2023 (08:00-08:30 CET)](Working-Group-HUSKY-Meeting-20230207)
+* [March 7th, 2023 (08:00-08:30 CET)](Working-Group-HUSKY-Meeting-20230307)
+* April 4th, 2023 (08:00-08:30 CEST)
+* May 9th, 2023 (08:00-08:30 CEST)
+* June 6th, 2023 (08:00-08:30 CEST)
+* July 4th, 2023 (08:00-08:30 CEST)
+* August 1st, 2023 (08:00-08:30 CEST): Canceled due to summer break/national holiday
+* September 5th, 2023 (08:00-08:30 CEST)
+* October 3rd, 2023 (08:00-08:30 CEST)
+* November 7th, 2023 (08:00-08:30 CET)
+* December 5th, 2023 (08:00-08:30 CET)
 
 ### 2022
 * [December 6th, 2022 (08:00-09:00 CET)](Working-Group-HUSKY-Meeting-20221206)
