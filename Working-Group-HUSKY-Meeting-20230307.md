@@ -6,7 +6,6 @@
 ## Presence:
 * Carole Kaiser (eHealth Suisse)
 * Quentin Ligier (HUG)
-* Nikola Tanjga (ELGA)
 * Roeland Luykx (RALY GmbH)
 * Tanja Reiterer (et-innovations)
 * Anna Jungwirth (et-innovations)
@@ -16,6 +15,7 @@
 ## Excused:
 * Martin Smock (eHealth Suisse)
 * Christoph Knöpfel (IHE Suisse)
+* Nikola Tanjga (ELGA)
 
 ## Agenda
 * Maven Repository
