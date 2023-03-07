@@ -35,10 +35,11 @@ No progress made. Organization of the DNS is on the way.
 
 ### Work in Progress
 * What is actually in work?
-
+ * some e-medication work was done
+* Some problems with PPQ tests. Server response where not answering correctly. Issue addressed.
 
 ### API Refactoring
-*
+* Postponed by eHealth Suisse to april.
 
 ### Varia
 * 
