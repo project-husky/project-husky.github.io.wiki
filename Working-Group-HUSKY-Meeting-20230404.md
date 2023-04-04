@@ -5,17 +5,17 @@
 
 ## Presence:
 * Carole Kaiser (eHealth Suisse)
-* Quentin Ligier (HUG)
 * Roeland Luykx (RALY GmbH)
 * Tanja Reiterer (et-innovations)
 * Anna Jungwirth (et-innovations)
 * Oliver Egger (ahdis ag)
-* Dmytro Rud (IPF Developer, adesso)
-* Martin Smock (eHealth Suisse)
-* Christoph Knöpfel (IHE Suisse)
 * Nikola Tanjga (ELGA)
 
 ## Excused:
+* Martin Smock (eHealth Suisse)
+* Christoph Knöpfel (IHE Suisse)
+* Quentin Ligier (HUG/ahdis ag)
+* Dmytro Rud (IPF Developer, adesso)
 
 ## Agenda
 * Maven Repository
@@ -37,10 +37,12 @@ Project open request is in progress
 
 ### Work in Progress
 * What is actually in work?
+* CH EMED (QL)
 
 
 ### API Refactoring
 * by eHealth Suisse.
+
 
 ### Varia
 * 
