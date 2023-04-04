@@ -30,12 +30,14 @@ There are some things to organize and configured to be able to push releases to 
 * Jira account 
 * Project open request
 * Maven config
+DNS is done.
+[www.projecthusky.org](https://www.projecthusky.org) points now to [project-husky.github.io](https://github.com/project-husky/project-husky.github.io)
 
-DNS is done. Check and config webpage is to be done.
 Jira account is created
-Project open request is in done
 
---> we are ready to deploy on maven central after changing maven config.
+Project open request is in done and finihed
+
+!!! we are ready to deploy on maven central after changing maven config !!!
 
 ### Work in Progress
 * What is actually in work?
