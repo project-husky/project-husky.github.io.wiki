@@ -31,17 +31,13 @@ There are some things to organize and configured to be able to push releases to 
 * Project open request
 * Maven config
 
-DNS is done. Check and config webpage is to be done.
-Jira account is created
-Project open request is in progress
-
 ### Work in Progress
 * What is actually in work?
-
+ * some e-medication work was done
+* Some problems with PPQ tests. Server response where not answering correctly. Issue addressed.
 
 ### API Refactoring
-* by eHealth Suisse
+* Postponed by eHealth Suisse to april.
 
 ### Varia
-* 
-
+* March 30th, 2023, Jahrestagung of IHE Suisse and HL7 Switzerland
