@@ -39,11 +39,10 @@ Project open request is in progress
 * What is actually in work?
 * CH EMED (QL)
 
-
 ### API Refactoring
-* by eHealth Suisse.
-
+* by eHealth Suisse. Offerte in Finalisierung für Konzept und Umsetzung. Sollte nächstes mal vorhanden sein.
 
 ### Varia
-* 
+* Carole wird länger weg sein (Mutterschaft) und ab Oktober wieder zurück. Stv. wird geregelt.
+
 
