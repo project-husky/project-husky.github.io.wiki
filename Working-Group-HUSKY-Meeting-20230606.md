@@ -28,7 +28,7 @@
 ## Discussion
 ### Maven Repository
 * Next release will be published
-* Regulary build of releases (all 3 months)
+* Regulary build of releases (all 3 months, monthly?)
 
 ### Source Code Repo / Processes
 To improve some QA, we should speak about some processes around developing in HUSKY. Here a proposal:
@@ -41,7 +41,7 @@ To improve some QA, we should speak about some processes around developing in HU
 ### Work in Progress
 What is actually in work?
 * Fix of integration tests
-* Work on eMedication
+* Work on eMedication (Quentin, Daniel)
 
 
 ### API Refactoring
