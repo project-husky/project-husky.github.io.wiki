@@ -17,6 +17,7 @@
 * Carole Kaiser (eHealth Suisse)
 * Quentin Ligier (HUG/ahdis ag)
 
+
 ## Agenda
 * Maven Repository
 * Source Code Repo / Processes
