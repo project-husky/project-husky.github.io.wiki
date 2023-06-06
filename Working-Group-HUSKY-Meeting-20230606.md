@@ -27,13 +27,15 @@
 
 ## Discussion
 ### Maven Repository
-Next release will be published
+* Next release will be published
+* Regulary build of releases (all 3 months)
 
 ### Source Code Repo / Processes
 To improve some QA, we should speak about some processes around developing in HUSKY. Here a proposal:
 * It is planned to protect the master branch. This branch should be used for building releases.
 * A new branch called "develop" should be introduced. This branch will also be protected and PR's can only be merged by people making reviews of the changes. should not be the same as developer.
 * Features/Bugfixes should always be done in branches with names like "bugfix/..." or "feature/..." and always merge by PR's
+  Namig to check
 
 
 ### Work in Progress
