@@ -4,20 +4,18 @@
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
 
 ## Presence:
-* Carole Kaiser (eHealth Suisse)
 * Roeland Luykx (RALY GmbH)
 * Tanja Reiterer (et-innovations)
 * Anna Jungwirth (et-innovations)
 * Oliver Egger (ahdis ag)
 * Nikola Tanjga (ELGA)
 * Martin Smock (eHealth Suisse)
-* Christoph Knöpfel (IHE Suisse)
 * Quentin Ligier (HUG/ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
 
 
 ## Excused:
-
+* Carole Kaiser (eHealth Suisse)
 
 ## Agenda
 * Maven Repository
