@@ -10,12 +10,12 @@
 * Oliver Egger (ahdis ag)
 * Nikola Tanjga (ELGA)
 * Martin Smock (eHealth Suisse)
-* Quentin Ligier (HUG/ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
 
 
 ## Excused:
 * Carole Kaiser (eHealth Suisse)
+* Quentin Ligier (HUG/ahdis ag)
 
 ## Agenda
 * Maven Repository
@@ -36,7 +36,10 @@ To improve some QA, we should speak about some processes around developing in HU
 
 
 ### Work in Progress
-* What is actually in work?
+What is actually in work?
+* Fix of integration tests
+* Work on eMedication
+
 
 ### API Refactoring
 * Status?
