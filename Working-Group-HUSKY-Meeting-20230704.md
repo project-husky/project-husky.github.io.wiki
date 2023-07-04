@@ -88,7 +88,7 @@ Issues:
 
 
 ### API Refactoring
-* Status?
+* Soprasteria is working on the API Refactoring - unify of configuration, similar calls on each API parts.
 
 ### Varia
 * 
