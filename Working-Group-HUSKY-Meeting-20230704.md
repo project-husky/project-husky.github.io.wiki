@@ -47,8 +47,8 @@ What is actually in work?
 *
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky-integration-tests/issues)
-* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues)
+* [Husky Api Issues](https://github.com/project-husky/husky-integration-tests/issues) (12 open)
+* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 
 ### API Refactoring
