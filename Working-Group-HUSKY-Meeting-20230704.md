@@ -46,6 +46,10 @@ What is actually in work?
 * Fix of certificates for reference environment
 *
 
+Issues:
+* [Husky Api Issues](https://github.com/project-husky/husky-integration-tests/issues)
+* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues)
+
 
 ### API Refactoring
 * Status?
