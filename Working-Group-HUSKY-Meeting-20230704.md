@@ -25,13 +25,19 @@
 
 ## Discussion
 ### Source Code Repo / Processes
-To improve some QA, we should speak about some processes around developing in HUSKY. Here a proposal:
+During last meeting, nikola proposed to have a look at the elga terminologit informations:
+[Contributing](https://gitlab.com/elga-gmbh/termgit-dev/-/blob/dev/CONTRIBUTING.md)
+[Code of conduct](https://gitlab.com/elga-gmbh/termgit-dev/-/blob/dev/CODE_OF_CONDUCT.md)
+
+Based on some point out of the above links, the proposal of the process would be:
 * It is planned to protect the master branch. This branch should be used for building releases.
 * A new branch called "develop" should be introduced. This branch will also be protected and PR's can only be merged by people making reviews of the changes. should not be the same as developer.
 * Contributing to the source code should always start with adding an issue with clear understandable requirements or bug descriptions.
-* Create your own brancht from the current development brancht with a name including the issue number.
+* Create your own branch from the current development branch with a name including the issue number.
 * Once you will be finished, you can make a Pull Request (PR) with a speaking merge title and the link to the issue.
 * Assign one or more reviewer
+* Once all reviews are done and ok, the PR will be merged
+
 
 
 ### Work in Progress
