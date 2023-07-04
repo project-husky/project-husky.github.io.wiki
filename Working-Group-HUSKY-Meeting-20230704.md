@@ -5,17 +5,16 @@
 
 ## Presence:
 * Roeland Luykx (RALY GmbH)
-* Tanja Reiterer (et-innovations)
-* Anna Jungwirth (et-innovations)
-* Oliver Egger (ahdis ag)
 * Nikola Tanjga (ELGA)
 * Martin Smock (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
-* Quentin Ligier (HUG/ahdis ag)
 
 ## Excused:
 * Carole Kaiser (eHealth Suisse)
-
+* Tanja Reiterer (et-innovations)
+* Anna Jungwirth (et-innovations)
+* Oliver Egger (ahdis ag)
+* Quentin Ligier (HUG/ahdis ag)
 
 ## Agenda
 * Source Code Repo / Processes
