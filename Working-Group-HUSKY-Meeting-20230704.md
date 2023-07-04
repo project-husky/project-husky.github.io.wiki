@@ -79,9 +79,8 @@ What is actually in work?
 [ERROR] Tests run: 64, Failures: 22, Errors: 7, Skipped: 0
 `
 
-
 * Fix of certificates for reference environment
-*
+* EMED Implementation is going on. New people are contributing to it.
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky-integration-tests/issues) (12 open)
