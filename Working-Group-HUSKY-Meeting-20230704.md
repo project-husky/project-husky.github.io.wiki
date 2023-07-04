@@ -43,7 +43,8 @@ Based on some point out of the above links, the proposal of the process would be
 ### Work in Progress
 What is actually in work?
 * Fix of integration tests
-* Work on eMedication (Quentin, Daniel)
+* Fix of certificates for reference environment
+*
 
 
 ### API Refactoring
