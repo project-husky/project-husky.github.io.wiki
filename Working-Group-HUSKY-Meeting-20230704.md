@@ -43,6 +43,44 @@ Based on some point out of the above links, the proposal of the process would be
 ### Work in Progress
 What is actually in work?
 * Fix of integration tests
+`[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   SimplePpfClientAtnaAuditTest.testSendPpq1AddDeletePolicy:293 expected: <true> but was: <false>
+[ERROR]   SimplePpqClientAtnaAuditTest.testSendPpq2:117 expected: not <null>
+[ERROR]   SimplePpqClientTest.testQueryHcpPolicyWithPolicy:172 expected: not <null>
+[ERROR]   SimplePpqClientTest.testQueryPolicyWithUnknownPid:98 expected: not <null>
+[ERROR]   SimplePpqClientTest.testQueryPolicyWithUnknownPolicySetId:128 expected: not <null>
+[ERROR]   CHPixV3FeedTest.feedTest:200 expected: <true> but was: <false>
+[ERROR]   CHProvideAndRegisterDocumentSetTest.submitJSONDocumentTest:252 expected: <true> but was: <false>
+[ERROR]   CHRegistryStoredQueryTest.queryFindDocuments:190 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationAtnaAuditTest.queryGetDocumentsMetadataOfCdaWithAuditMessage:142->checkAuditLogging:274 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationAtnaAuditTest.retrieveDocumentCdaTest:201->checkAuditLogging:274 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationAtnaAuditTest.submitPdfDocTest:248 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationQueryDocumentsTest.queryFindDocumentsEmptyResponseTest:149 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationQueryDocumentsTest.queryFindDocumentsMetadataOfCda:359 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationQueryDocumentsTest.queryFindDocumentsMetadataOfPdf:217 expected: <true> but was: <false>
+[ERROR]   ConvenienceCommunicationSubmitDocumentTest.submitPdfDocTest:142 expected: <true> but was: <false>
+[ERROR]   ConvenienceMasterPatientIndexV3AtnaAuditTest.queryPatientDemographicsWithAtnaAuditMessageTest:127->checkAuditLogging:239 expected: <true> but was: <false>
+[ERROR]   ConvenienceMasterPatientIndexV3AtnaAuditTest.queryPatientIdTest:214->checkAuditLogging:239 expected: <true> but was: <false>
+[ERROR]   ConvenienceMasterPatientIndexV3AtnaAuditTest.updatePatientTest:178->checkAuditLogging:239 expected: <true> but was: <false>
+[ERROR]   PdqV3QueryTest.ITI47ConsumerQueryPatientPatientIdFoundTest:270 expected: <true> but was: <false>
+[ERROR]   PdqV3QueryTest.ITI47ConsumerQueryPatientPatientIdMultipleCriteria:347 expected: <true> but was: <false>
+[ERROR]   PdqV3QueryTest.ITI47ConsumerQueryPatientPatientIdNotFoundTest:234 expected: <true> but was: <false>
+[ERROR]   PdqV3QueryTest.ITI47ConsumerQueryPatientPatientIdSearchByName:305 expected: <true> but was: <false>
+[ERROR] Errors: 
+[ERROR]   SimplePpfClientTest.setup:163->requestIdpAssertion:192 » ClientSend javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[ERROR]   SimplePpfClientTest.setup:163->requestIdpAssertion:192 » ClientSend javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[ERROR]   SimplePpfClientTest.setup:163->requestIdpAssertion:192 » ClientSend javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[ERROR]   SimplePpfClientTest.setup:163->requestIdpAssertion:192 » ClientSend javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[ERROR]   ConvenienceCommunicationSubmitDocumentTest.replaceCdaDocTest:237 » WebService Could not receive Message.
+[ERROR]   ConvenienceCommunicationSubmitDocumentTest.submitCdaDocTest:170 » WebService Could not receive Message.
+[ERROR]   ConvenienceCommunicationSubmitDocumentTest.submitDocumentWrongMetadataTest:203 » WebService Could not receive Message.
+[INFO] 
+[ERROR] Tests run: 64, Failures: 22, Errors: 7, Skipped: 0
+`
+
+
 * Fix of certificates for reference environment
 *
 
