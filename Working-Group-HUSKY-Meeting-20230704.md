@@ -91,6 +91,7 @@ Issues:
 * Soprasteria is working on the API Refactoring - unify of configuration, similar calls on each API parts.
 
 ### Varia
-* 
+* Andreas Schuler (andreas.schuler@elga.gv.at) will be the head of architect of ELGA will join us in future
+
 
 
