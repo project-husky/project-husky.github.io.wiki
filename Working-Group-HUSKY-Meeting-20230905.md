@@ -5,29 +5,28 @@
 
 ## Presence:
 * Roeland Luykx (RALY GmbH)
+* Anna Jungwirth (et-innovations)
+* Carole Kaiser (eHealth Suisse)
 * Nikola Tanjga (ELGA)
 * Martin Smock (eHealth Suisse)
-* Dmytro Rud (IPF Developer, adesso)
-
-* Carole Kaiser (eHealth Suisse)
-* Tanja Reiterer (et-innovations)
-* Anna Jungwirth (et-innovations)
 * Oliver Egger (ahdis ag)
+
+* Tanja Reiterer (et-innovations)
+* Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (HUG/ahdis ag)
 
 ## Excused:
 
 ## Agenda
 * Source Code Repo / Processes
-* Work in Progress
 * API Refactoring
+* Work in Progress
 * Varia
 
 ## Discussion
 ### Source Code Repo / Processes
 
-
-
+### API Refactoring
 
 ### Work in Progress
 What is actually in work?
@@ -39,11 +38,10 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 
-### API Refactoring
-* Soprasteria is working on the API Refactoring - unify of configuration, similar calls on each API parts.
+
 
 ### Varia
-* Andreas Schuler (andreas.schuler@elga.gv.at) will be the head of architect of ELGA will join us in future
+
 
 
 
