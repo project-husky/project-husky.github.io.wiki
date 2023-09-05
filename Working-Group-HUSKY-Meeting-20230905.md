@@ -35,7 +35,7 @@ Next month more informations.
 What is actually in work?
 * Fix of integration tests
 * EMED Implementation is going on. New people are contributing to it.
-* PDQ Transaktion ITI-47 anpassungen (et-innovations) issue wird noch erfasst.
+* PDQ Transaktion ITI-47 bug fix (et-innovations) issue.
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
 
 Issues:
