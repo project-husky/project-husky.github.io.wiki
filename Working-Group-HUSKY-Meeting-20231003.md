@@ -44,7 +44,7 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 ### Varia
-* Next week projectathon in Bern. Husky as part of the vaccination module under test.
+*
 
 ### Next Release
 * Date open. Depends on status of work. Possible end of November?
