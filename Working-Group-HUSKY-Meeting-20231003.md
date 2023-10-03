@@ -29,7 +29,9 @@
 
 ## Discussion
 ### API Refactoring
-Presentation/Demonstration
+Presentation/Demonstration durch Christian Fuchs von Sopra Steria
+
+
 
 ### Work in Progress
 What is actually in work?
