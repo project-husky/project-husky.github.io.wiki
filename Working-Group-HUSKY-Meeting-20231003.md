@@ -13,12 +13,12 @@
 * Martin Smock (eHealth Suisse)
 * Oliver Egger (ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
-* Tanja Reiterer (et-innovations)
-* Quentin Ligier (HUG/ahdis ag)
-* Andreas Schuler (ELGA)
+* Christian Fuchs (Sopra Steria)
 
 ## Excused:
-
+* Quentin Ligier (ahdis ag)
+* Andreas Schuler (ELGA)
+* Tanja Reiterer (et-innovations)
 
 ## Agenda
 * API Refactoring
