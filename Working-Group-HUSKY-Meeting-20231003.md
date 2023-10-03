@@ -40,7 +40,7 @@ What is actually in work?
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (11 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (19 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
