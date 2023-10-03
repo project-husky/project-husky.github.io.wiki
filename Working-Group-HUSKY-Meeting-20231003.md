@@ -46,7 +46,7 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
-*
+* Erfolgreiche Tests mit dem Impfmodul (Husky integriert) am PAT 2023 
 
 ### Next Release
 * Date open. Depends on status of work. Possible end of November?
