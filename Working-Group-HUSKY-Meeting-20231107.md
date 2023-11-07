@@ -30,11 +30,11 @@
 ## Discussion
 ### TBD
 
-### Work in Progress
+### Status/Work in Progress
 What is actually in work?
-* 
+* Convenience API - status?
 * Integration Tests - Still open. Problems of mix-up of classes from different implementations (IPF/opensaml). Principle of wrapper class was not followed on migration.
-* EMED?
+* EMED: Status?
 * PDQ Transaktion ITI-47 bug fix (et-innovations) issue.
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
 
