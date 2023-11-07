@@ -1,4 +1,4 @@
-# Meeting Workgroup Husky (oktober 3rd, 2023, 08:00-08:30 CET)
+# Meeting Workgroup Husky (Oktober 3rd, 2023, 08:00-08:30 CET)
 
 !!! DRAFT DRAFT DRAFT !!!
 
