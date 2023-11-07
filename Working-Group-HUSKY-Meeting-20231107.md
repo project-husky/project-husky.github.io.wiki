@@ -18,12 +18,11 @@
 * Andreas Schuler (ELGA)
 * Tanja Reiterer (et-innovations)
 
-
 ## Excused:
 
+
 ## Agenda
-* tbd
-* Work in Progress
+* Status/Work in Progress
 * Varia
 * Next Release
 * Next Meeting
@@ -33,9 +32,9 @@
 
 ### Work in Progress
 What is actually in work?
-
-* Fix of integration tests
-* EMED Implementation is going on. New people are contributing to it.
+* 
+* Integration Tests - Still open. Problems of mix-up of classes from different implementations (IPF/opensaml). Principle of wrapper class was not followed on migration.
+* EMED?
 * PDQ Transaktion ITI-47 bug fix (et-innovations) issue.
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
 
