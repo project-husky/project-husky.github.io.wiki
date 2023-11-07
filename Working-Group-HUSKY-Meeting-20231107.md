@@ -50,4 +50,4 @@ Issues:
 * Date open. Depends on status of work. Possible end of November?
 
 ### Next Meeting
-November 5th, 2023
+December 5th, 2023
