@@ -1,6 +1,4 @@
-# Meeting Workgroup Husky (Oktober 3rd, 2023, 08:00-08:30 CET)
-
-!!! DRAFT DRAFT DRAFT !!!
+# Meeting Workgroup Husky (November 7th, 2023, 08:00-08:30 CET)
 
 ## Access:
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
@@ -10,16 +8,15 @@
 * Anna Jungwirth (et-innovations)
 * Carole Kaiser (eHealth Suisse)
 * Nikola Tanjga (ELGA)
-* Martin Smock (eHealth Suisse)
-* Oliver Egger (ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
-* Christian Fuchs (Sopra Steria)
 * Quentin Ligier (ahdis ag)
 * Andreas Schuler (ELGA)
-* Tanja Reiterer (et-innovations)
 
 ## Excused:
-
+* Christian Fuchs (Sopra Steria)
+* Tanja Reiterer (et-innovations)
+* Oliver Egger (ahdis ag)
+* Martin Smock (eHealth Suisse)
 
 ## Agenda
 * Status/Work in Progress
@@ -27,15 +24,12 @@
 * Next Release
 * Next Meeting
 
-## Discussion
-### TBD
-
 ### Status/Work in Progress
 What is actually in work?
-* Convenience API - status?
+* Convenience API - Work has to be postponed du to releasing the ImpfModule. Current status will be pushed to a separate branch. Meeting coordination by Carole. Finishing work by end of year.
 * Integration Tests - Still open. Problems of mix-up of classes from different implementations (IPF/opensaml). Principle of wrapper class was not followed on migration.
-* EMED: Status?
-* PDQ Transaktion ITI-47 bug fix (et-innovations) issue.
+* EMED: No status info. Invitation do daniel for participating in this meeting should be organized (RL)
+* PDQ Transaktion ITI-47 bug fix (et-innovations) issue. Fixed.
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
 
 Issues:
@@ -46,7 +40,7 @@ Issues:
 * 
 
 ### Next Release
-* Date open. Depends on status of work. Possible end of November?
+* Date open. Depends on status of work. Possible end of November? Check for release date of IPF (Dmytro)
 
 ### Next Meeting
 December 5th, 2023
