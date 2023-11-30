@@ -30,6 +30,11 @@
 ### New HUSKY API
 * Vorstellung API
 
+### Dependency Updates
+* Java 17 ff
+* Spring-Boot 3
+* IPF - Spring?
+
 ### Status/Work in Progress
 What is actually in work?
 * Integration Tests - Offene Punkte PPQ
