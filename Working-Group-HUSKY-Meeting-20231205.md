@@ -21,15 +21,18 @@
 ## Excused:
 
 ## Agenda
+* New HUSKY API (Service)
 * Status/Work in Progress
 * Varia
 * Next Release
 * Next Meeting
 
+### New HUSKY API
+* Vorstellung API
+
 ### Status/Work in Progress
 What is actually in work?
-* Convenience API - Work has to be postponed du to releasing the ImpfModule. Current status will be pushed to a separate branch. Meeting coordination by Carole. Finishing work by end of year.
-* Integration Tests - Still open. Problems of mix-up of classes from different implementations (IPF/opensaml). Principle of wrapper class was not followed on migration.
+* Integration Tests - Offene Punkte PPQ
 * EMED: No status info. Invitation do daniel for participating in this meeting should be organized (RL)
 * PDQ Transaktion ITI-47 bug fix (et-innovations) issue. Fixed.
 * Mobile access gateway will be switched to the husky api. IPF update in husky.
