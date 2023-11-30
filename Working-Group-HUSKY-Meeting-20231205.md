@@ -22,6 +22,7 @@
 
 ## Agenda
 * New HUSKY API (Service)
+* Dependency Updates
 * Status/Work in Progress
 * Varia
 * Next Release
