@@ -7,18 +7,18 @@
 
 ## Presence:
 * Roeland Luykx (RALY GmbH)
-* Anna Jungwirth (et-innovations)
 * Carole Kaiser (eHealth Suisse)
-* Nikola Tanjga (ELGA)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Andreas Schuler (ELGA)
 * Christian Fuchs (Sopra Steria)
-* Tanja Reiterer (et-innovations)
-* Oliver Egger (ahdis ag)
 * Martin Smock (eHealth Suisse)
 
 ## Excused:
+* Nikola Tanjga (ELGA)
+* Anna Jungwirth (et-innovations)
+* Tanja Reiterer (et-innovations)
+* Oliver Egger (ahdis ag)
 
 ## Agenda
 * New HUSKY API (Service)
