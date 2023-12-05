@@ -12,6 +12,7 @@
 * Quentin Ligier (ahdis ag)
 * Andreas Schuler (ELGA)
 * Christian Fuchs (Sopra Steria)
+* Claudiu Abrudan (Sopra Steria)
 * Martin Smock (eHealth Suisse)
 
 ## Excused:
@@ -29,7 +30,10 @@
 * Next Meeting
 
 ### New HUSKY API (Christian Fuchs)
-* Vorstellung API
+* Presentation API / Service
+* Code integration in a new branch to husky project (new maven module)
+* Integrationtests to the integration project
+
 
 ### Dependency Updates (All, Diskussion)
 * Java 17 ff
