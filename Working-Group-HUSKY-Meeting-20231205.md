@@ -28,10 +28,10 @@
 * Next Release
 * Next Meeting
 
-### New HUSKY API
+### New HUSKY API (Christian Fuchs)
 * Vorstellung API
 
-### Dependency Updates
+### Dependency Updates (All, Diskussion)
 * Java 17 ff
 * Spring-Boot 3
 * IPF - Spring?
