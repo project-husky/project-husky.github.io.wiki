@@ -35,6 +35,7 @@ new Relase 2.2.0 done in december 2023 with updates on dependencies
 ### Status/Work in Progress
 What is actually in work?
 * [New API Service in branch husky-service-module] (https://github.com/project-husky/husky/tree/husky-service-module) finished?
+* PPQ IPF implementation?
 * EMED?
 * SpringBoot 3?
 
