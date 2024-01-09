@@ -10,15 +10,15 @@
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
-* Andreas Schuler (ELGA)
-* Christian Fuchs (Sopra Steria)
-* Claudiu Abrudan (Sopra Steria)
 * Martin Smock (eHealth Suisse)
-* Nikola Tanjga (ELGA)
-* Anna Jungwirth (et-innovations)
-* Tanja Reiterer (et-innovations)
 
 ## Excused:
+* Andreas Schuler (ELGA)
+* Nikola Tanjga (ELGA)
+* Christian Fuchs (Sopra Steria)
+* Claudiu Abrudan (Sopra Steria)
+* Anna Jungwirth (et-innovations)
+* Tanja Reiterer (et-innovations)
 
 ## Agenda
 * Release
@@ -27,28 +27,27 @@
 * Next Meeting
 
 ### Release
-new Relase 2.2.0 done in december 2023 with updates on dependencies
+latest relase 2.2.0 done in december 2023 with updates on dependencies [see](https://github.com/project-husky/husky/releases/tag/husky-api-2.2.0)
 * update spring 
 * update IPF
-
+* fixes
 
 ### Status/Work in Progress
 What is actually in work?
-* [New API Service in branch husky-service-module] (https://github.com/project-husky/husky/tree/husky-service-module) finished?
-* PPQ IPF implementation?
-* EMED?
-* SpringBoot 3?
+* [New API Service in branch husky-service-module](https://github.com/project-husky/husky/tree/husky-service-module) finished?
+* PPQ IPF implementation (4.8 MS5)
+* EMED --> invitation for daniel to the meeting
+* Spring-Boot3 open due to FHIR issues
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (15 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
-* Husky library is not thread safe. Soprasteria has a proposal.
+* nothing news
 
 ### Next Release
-* Date open. Depends on status of work. Possible end of November? 
-* Check for release date of IPF (Dmytro) -> new release available
+* February, depends on the tests and merge of the new API.
 
 ### Next Meeting
-January 9th, 2024
+February 6th, 2024
