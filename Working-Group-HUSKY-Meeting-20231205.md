@@ -1,7 +1,5 @@
 # Meeting Workgroup Husky (December 5th, 2023, 08:00-08:30 CET)
 
-!!! DRAFT DRAFT !!!
-
 ## Access:
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
 
