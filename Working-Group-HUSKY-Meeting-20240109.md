@@ -21,17 +21,22 @@
 ## Excused:
 
 ## Agenda
-* Release 2.2.0
+* Release
 * Status/Work in Progress
 * Varia
 * Next Meeting
 
+### Release
+new Relase 2.2.0 done in december 2023 with updates on dependencies
+* update spring 
+* update IPF
+
 
 ### Status/Work in Progress
 What is actually in work?
-* [New API Service in branch husky-service-module] (https://github.com/project-husky/husky/tree/husky-service-module)
+* [New API Service in branch husky-service-module] (https://github.com/project-husky/husky/tree/husky-service-module) finished?
 * EMED?
-* 
+* SpringBoot 3?
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (15 open)
