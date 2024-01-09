@@ -1,7 +1,5 @@
 # Meeting Workgroup Husky (January 9th, 2024, 08:00-08:30 CET)
 
-!!! DRAFT DRAFT !!!
-
 ## Access:
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
 
