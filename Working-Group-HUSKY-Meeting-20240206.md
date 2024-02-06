@@ -34,6 +34,7 @@
 What is actually in work?
 * Review/Fix of New API Service in branch husky-service-module is currently in work. Solving the javadoc problem with the Lombok @Builder implementation
 * Different PR are merged
+* CDA Part EMED no longer use. Code cleanup on this part.
 
 ### Update Dependencies
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
