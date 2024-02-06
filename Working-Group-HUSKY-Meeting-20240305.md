@@ -54,4 +54,4 @@ Answer/Diskussion: After release of today standing, the update can be done and w
 * ??
 
 ### Next Meeting
-April 5th, 2024
+April 2nd, 2024
