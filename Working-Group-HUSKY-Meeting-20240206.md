@@ -34,7 +34,7 @@
 What is actually in work?
 * Review/Fix of New API Service in branch husky-service-module is currently in work. Solving the javadoc problem with the Lombok @Builder implementation
 * Different PR are merged
-* CDA Part EMED no longer use. Code cleanup on this part.
+* CDA Part EMED no longer use. Code cleanup on this part if there is some code.
 
 ### Update Dependencies
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
@@ -46,7 +46,7 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
-* ??
+* 25. April 2024: Anual Meeting of IHE Suisse and HL7 Switzerland in Olten.
 
 ### Next Release
 * Release with the new API Service will be done in february after solving the javadoc problem.
