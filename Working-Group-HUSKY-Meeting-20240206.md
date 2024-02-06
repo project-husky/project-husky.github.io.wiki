@@ -10,16 +10,19 @@
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
+* David Kern (IHE Suisse)
+* Daniel VAZQUEZ RIVERA (HUG) 
+
+## Excused:
+* Martin Smock (eHealth Suisse)
+* Oliver Egger (ahdis)
 * Andreas Schuler (ELGA)
 * Nikola Tanjga (ELGA)
 * Christian Fuchs (Sopra Steria)
 * Claudiu Abrudan (Sopra Steria)
 * Anna Jungwirth (et-innovations)
 * Tanja Reiterer (et-innovations)
-* David Kern (IHE Suisse)
 
-## Excused:
-* Martin Smock (eHealth Suisse)
 
 ## Agenda
 * Status/Work in Progress
