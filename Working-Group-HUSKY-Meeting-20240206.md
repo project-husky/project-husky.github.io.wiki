@@ -10,7 +10,6 @@
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
-* Martin Smock (eHealth Suisse)
 * Andreas Schuler (ELGA)
 * Nikola Tanjga (ELGA)
 * Christian Fuchs (Sopra Steria)
@@ -20,6 +19,7 @@
 * David Kern (IHE Suisse)
 
 ## Excused:
+* Martin Smock (eHealth Suisse)
 
 ## Agenda
 * Status/Work in Progress
