@@ -35,6 +35,11 @@ What is actually in work?
 * Review/Fix of New API Service in branch husky-service-module is currently in work. Solving the javadoc problem with the Lombok @Builder implementation
 * Different PR are merged
 
+### Update Dependencies
+* Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
+Question: 2 versions of Husky maintaining?
+Answer/Diskussion: After release of today standing, the update can be done and we will see for maintenance on old version if somebody needs it. The main line will go on update.
+
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (17 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
