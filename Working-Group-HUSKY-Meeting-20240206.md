@@ -17,34 +17,30 @@
 * Claudiu Abrudan (Sopra Steria)
 * Anna Jungwirth (et-innovations)
 * Tanja Reiterer (et-innovations)
+* David Kern (IHE Suisse)
 
 ## Excused:
 
 ## Agenda
-* Release
 * Status/Work in Progress
 * Varia
+* Next Release
 * Next Meeting
-
-### Release
-
 
 ### Status/Work in Progress
 What is actually in work?
-* [New API Service in branch husky-service-module](https://github.com/project-husky/husky/tree/husky-service-module) finished?
-* PPQ IPF implementation (4.8 MS5)
-* EMED --> invitation for daniel to the meeting
-* Spring-Boot3 open due to FHIR issues
+* Review/Fix of New API Service in branch husky-service-module is currently in work. Solving the javadoc problem with the Lombok @Builder implementation
+* Different PR are merged
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (15 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (17 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
-* nothing news
+* ??
 
 ### Next Release
-* February, depends on the tests and merge of the new API.
+* Release with the new API Service will be done in february after solving the javadoc problem.
 
 ### Next Meeting
 March 5th, 2024
