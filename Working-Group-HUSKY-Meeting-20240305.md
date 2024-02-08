@@ -17,7 +17,6 @@
 * Nikola Tanjga (ELGA)
 * Christian Fuchs (Sopra Steria)
 * Claudiu Abrudan (Sopra Steria)
-* Anna Jungwirth (et-innovations)
 * Tanja Reiterer (et-innovations)
 * David Kern (IHE Suisse)
 
