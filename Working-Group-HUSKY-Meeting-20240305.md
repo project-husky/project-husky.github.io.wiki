@@ -50,7 +50,7 @@ Answer/Discussion: After release of today standing, the update can be done and w
 
 
 ### Varia
-* April 25, 2024: Annual Meeting of IHE Suisse and HL7 Switzerland in Olten.
+* April 25, 2024: Annual Meeting of IHE Suisse and HL7 Switzerland in Olten ([register here](https://docs.google.com/forms/d/e/1FAIpQLScwmrXERxQ3TGGQESzbASWevTsGTfWX2w6p4vDw1tG0QzKUtA/viewform))
 
 ### Next Release
 * ??
