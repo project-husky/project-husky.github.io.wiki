@@ -1,7 +1,5 @@
 # Meeting Workgroup Husky (March 5th, 2024, 08:00-08:30 CET)
 
-!!! DRAFT DRAFT !!!
-
 ## Access:
 [Google Meet](https://meet.google.com/owf-gdzq-rek)
 
@@ -11,17 +9,15 @@
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Daniel VAZQUEZ RIVERA (HUG) 
+* Andreas Schuler (ELGA)
+
+## Excused:
 * Martin Smock (eHealth Suisse)
 * Oliver Egger (ahdis)
-* Andreas Schuler (ELGA)
-* Nikola Tanjga (ELGA)
 * Christian Fuchs (Sopra Steria)
 * Claudiu Abrudan (Sopra Steria)
 * Tanja Reiterer (et-innovations)
 * David Kern (IHE Suisse)
-
-
-## Excused:
 
 
 ## Agenda
