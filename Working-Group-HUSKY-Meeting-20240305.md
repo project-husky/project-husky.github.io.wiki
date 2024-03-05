@@ -32,6 +32,9 @@
 * Next Meeting
 
 ### Status/Work in Progress
+Release
+* latest release v[2.3.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.3.0) (Feb 8m 2024)
+
 What is actually in work?
 * tbd
 
