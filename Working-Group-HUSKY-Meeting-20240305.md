@@ -46,11 +46,11 @@ Issues:
 ### Update Dependencies
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
 Question: 2 versions of Husky maintaining?
-Answer/Diskussion: After release of today standing, the update can be done and we will see for maintenance on old version if somebody needs it. The main line will go on update.
+Answer/Discussion: After release of today standing, the update can be done and we will see for maintenance on old version if somebody needs it. The main line will go on update.
 
 
 ### Varia
-* 25. April 2024: Anual Meeting of IHE Suisse and HL7 Switzerland in Olten.
+* April 25, 2024: Annual Meeting of IHE Suisse and HL7 Switzerland in Olten.
 
 ### Next Release
 * ??
