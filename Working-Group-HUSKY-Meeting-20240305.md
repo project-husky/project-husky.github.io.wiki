@@ -41,8 +41,9 @@ Issues:
 
 ### Update Dependencies
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
-Question: 2 versions of Husky maintaining?
-Answer/Discussion: After release of today standing, the update can be done and we will see for maintenance on old version if somebody needs it. The main line will go on update.
+* HAPI FHIR should be ready
+* IPF is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
+as soon as IPF will be ready we will start the migration.
 
 
 ### Varia
