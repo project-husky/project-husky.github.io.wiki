@@ -52,4 +52,4 @@ as soon as IPF will be ready we will start the migration.
 * Next version number after dependency update? 2.5? 3.0?
 
 ### Next Meeting
-June 7th, 2024
+June 4th, 2024
