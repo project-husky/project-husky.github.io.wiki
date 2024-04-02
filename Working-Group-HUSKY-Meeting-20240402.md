@@ -32,8 +32,7 @@ Release
 * latest release v[2.3.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.3.0) (Feb 8, 2024)
 
 What is actually in work?
-* Pull request is ready to merge
-* Small fix EMED is done
+
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open)
