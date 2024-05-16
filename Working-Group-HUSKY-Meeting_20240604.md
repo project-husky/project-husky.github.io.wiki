@@ -30,26 +30,28 @@
 
 ### Status/Work in Progress
 Release
-* latest release v[2.3.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.3.0) (Feb 8, 2024)
+* latest release v[2.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.0) (May 16th, 2024)
 
 What is actually in work?
-* Question about yaml file for valueset: still in use for new valuesets. See tickets
+* 
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (10 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (11 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Update Dependencies
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
-* HAPI FHIR should be ready
-* IPF is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
+  * HAPI FHIR 7.x should be ready
+  * spring-boot 3.2.x
+  * IPF 5.x is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
 as soon as IPF will be ready we will start the migration.
+  * Will end in release 3.0.0 due to major changes in denpendent frameworks
 
 ### Varia
 * April 25, 2024: Annual Meeting of IHE Suisse and HL7 Switzerland in Olten ([register here](https://docs.google.com/forms/d/e/1FAIpQLScwmrXERxQ3TGGQESzbASWevTsGTfWX2w6p4vDw1tG0QzKUtA/viewform))
 
 ### Next Release
-* Next version number after dependency update? 2.5? 3.0?
+* Next version number after dependency update? 3.0?
 
 ### Next Meeting
-July 4th, 2024
+July 2nd, 2024
