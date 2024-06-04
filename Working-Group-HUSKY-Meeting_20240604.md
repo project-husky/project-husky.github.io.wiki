@@ -35,7 +35,10 @@ Release
 
 What is actually in work?
 * Timeout Configuration ([PR#130](https://github.com/project-husky/husky/pull/130))
-* 
+* Code Formatting: During migration of the project from ehealtConnector the documentation about the codestyle is missing. The configuration of the codeformat and codecleanup (eclipse and maven plugin formatting) where removed! The fromatting is still the same, because there was never a discussion about it. the main issue is the "tab" versus "space". according to the formatting until now its tab with the equivalent of 4 spaces. As PL, I will check for other possibilities - like maven plugin for formatting. Proposals are prettier-java and google-java-format. The requirements:
+  * Usable in different IDE's (Eclipse, IntelliJ, VSC...)
+  * Formatting on save
+  * Formatting and validation by maven
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (12 open)
