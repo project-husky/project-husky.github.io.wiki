@@ -56,7 +56,7 @@ as soon as IPF will be ready we will start the migration.
 * 
 
 ### Next Release
-* release v2.4.1 in pipeline, wating for PR 130
+* release v2.4.1 in pipeline, wating for [PR#130](https://github.com/project-husky/husky/pull/130)
 
 ### Next Meeting
 July 2nd, 2024
