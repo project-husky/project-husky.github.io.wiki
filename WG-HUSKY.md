@@ -11,7 +11,7 @@ and will do the general coordination.
 If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.ch](mailto:husky@ihe-suisse.ch) to get in contact.
 
 ## Meetings
-### [2024](WG-HUSKY-Meetings-2024)
+### [2024](WG-HUSKY-Meeting-2024)
 * [January 9th, 2024 (08:00-09:00 CET)](WG-HUSKY-Meeting-20240109)
 * [February 6th, 2024 (08:00-09:00 CET)](WG-HUSKY-Meeting-20240206)
 * [March 5th, 2024 (08:00-09:00 CET)](WG-HUSKY-Meeting-20240305)
@@ -25,7 +25,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * November 5th, 2024 (08:00-09:00 CET)
 * Deccember 3rd, 2024 (08:00-09:00 CET)
 
-### [2023](WG-HUSKY-Meetings-2023)
+### [2023](WG-HUSKY-Meeting-2023)
 
-### [2022](WG-HUSKY-Meetings-2022)
+### [2022](WG-HUSKY-Meeting-2022)
 
