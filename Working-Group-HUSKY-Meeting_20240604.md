@@ -32,11 +32,13 @@
 Release
 * latest release v[2.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.0) (May 16th, 2024)
 
+
 What is actually in work?
+* Timeout Configuration ([PR#130](https://github.com/project-husky/husky/pull/130))
 * 
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (11 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (12 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Update Dependencies
@@ -48,10 +50,10 @@ as soon as IPF will be ready we will start the migration.
   * Will end in release 3.0.0 due to major changes in denpendent frameworks
 
 ### Varia
-* April 25, 2024: Annual Meeting of IHE Suisse and HL7 Switzerland in Olten ([register here](https://docs.google.com/forms/d/e/1FAIpQLScwmrXERxQ3TGGQESzbASWevTsGTfWX2w6p4vDw1tG0QzKUtA/viewform))
+* 
 
 ### Next Release
-* Next version number after dependency update? 3.0?
+* release v2.4.1 in pipeline, wating for PR 130
 
 ### Next Meeting
 July 2nd, 2024
