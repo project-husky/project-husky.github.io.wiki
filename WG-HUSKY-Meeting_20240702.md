@@ -1,3 +1,64 @@
 # Meeting Workgroup Husky (July 2nd, 2024, 08:00-08:30 CET)
 
 !!! DRAFT !!!
+
+## Access:
+[Google Meet](https://meet.google.com/owf-gdzq-rek)
+
+## Presence:
+* Roeland Luykx (RALY GmbH)
+* Carole Kaiser (eHealth Suisse)
+* Dmytro Rud (IPF Developer, adesso)
+* Quentin Ligier (ahdis ag)
+* Daniel VAZQUEZ RIVERA (HUG) 
+* Oliver Egger (ahdis)
+* Martin Smock (eHealth Suisse)
+* Christian Fuchs (Sopra Steria)
+* Claudiu Abrudan (Sopra Steria)
+* Andreas Schuler (ELGA)
+* Tanja Reiterer (et-innovations)
+* David Kern (IHE Suisse)
+
+## Excused/Not available:
+
+
+## Agenda
+* Status/Work in Progress
+* Update Dependencies
+* Varia
+* Next Release
+* Next Meeting
+
+### Status/Work in Progress
+Release
+* latest release v[2.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.0) (May 16th, 2024)
+
+
+What is actually in work?
+* Timeout Configuration ([PR#130](https://github.com/project-husky/husky/pull/130))
+* [Code Formatting](https://github.com/project-husky/husky/issues/132): During migration of the project from ehealtConnector the documentation about the codestyle and codeformat is missing. The configuration of the codeformat and codecleanup (eclipse and maven plugin formatting) where removed! The formatting is still the same, because there was never a discussion about it. The main issue is the **_tab_** versus **_space_**. according to the formatting until now its **_tab_** with the equivalent of **_4 spaces_**. As PL, I will check for other possibilities - like maven plugin for formatting. Proposals are prettier-java and google-java-format. The requirements:
+  * Usable in different IDE's (Eclipse, IntelliJ, VSC...)
+  * Formatting on save
+  * Formatting and validation by maven
+
+Issues:
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open)
+* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
+
+### Update Dependencies
+* Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
+  * HAPI FHIR 7.x should be ready
+  * spring-boot 3.2.x
+  * IPF 5.x is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
+as soon as IPF will be ready we will start the migration.
+  * Will end in release 3.0.0 due to major changes in denpendent frameworks
+  * Timeline for Release? Depends on IPF/CXF - not date available.
+
+### Varia
+* TraceId for audit logs in work.
+
+### Next Release
+* release v2.4.1 in pipeline, wating for [PR#130](https://github.com/project-husky/husky/pull/130)
+
+### Next Meeting
+September 2nd, 2024
