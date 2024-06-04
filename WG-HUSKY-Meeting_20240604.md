@@ -51,6 +51,7 @@ Issues:
   * IPF 5.x is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
 as soon as IPF will be ready we will start the migration.
   * Will end in release 3.0.0 due to major changes in denpendent frameworks
+  * Timeline for Release? Depends on IPF/CXF - not date available.
 
 ### Varia
 * 
