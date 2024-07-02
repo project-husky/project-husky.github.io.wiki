@@ -11,15 +11,15 @@
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Daniel VAZQUEZ RIVERA (HUG) 
-* Oliver Egger (ahdis)
-* Martin Smock (eHealth Suisse)
-* Christian Fuchs (Sopra Steria)
-* Claudiu Abrudan (Sopra Steria)
 * Andreas Schuler (ELGA)
 * Tanja Reiterer (et-innovations)
-* David Kern (IHE Suisse)
+
 
 ## Excused/Not available:
+* Oliver Egger (ahdis)
+* Christian Fuchs (Sopra Steria)
+* Claudiu Abrudan (Sopra Steria)
+
 
 
 ## Agenda
