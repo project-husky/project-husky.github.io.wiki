@@ -67,4 +67,4 @@ Issues:
 * release 2.4.2 with open PRs and im possible with the generated valuesets end of week KW27 05.07.2024
 
 ### Next Meeting
-Oktober 3rd, 2024
+Oktober 1st, 2024
