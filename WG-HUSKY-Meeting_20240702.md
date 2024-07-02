@@ -24,7 +24,6 @@
 
 ## Agenda
 * Status/Work in Progress
-* Update Dependencies
 * Varia
 * Next Release
 * Next Meeting
