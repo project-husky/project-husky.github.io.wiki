@@ -37,7 +37,7 @@ What is actually in work?
 
 * [PR Fix initialization of eMed sections in Compositions](https://github.com/project-husky/husky/pull/136)
 
-* Integration Tests Release v2.4.1 not yet done due to failing valueset tests.
+* Integration Tests Release v2.4.1 not yet done due to failing valueset tests. (Hint User Agent missing)
 
 * [Code Formatting](https://github.com/project-husky/husky/issues/132): During migration of the project from ehealtConnector the documentation about the codestyle and codeformat is missing. The configuration of the codeformat and codecleanup (eclipse and maven plugin formatting) where removed! The formatting is still the same, because there was never a discussion about it. The main issue is the **_tab_** versus **_space_**. according to the formatting until now its **_tab_** with the equivalent of **_4 spaces_**. As PL, I will check for other possibilities - like maven plugin for formatting. Proposals are prettier-java and google-java-format. The requirements:
   * Usable in different IDE's (Eclipse, IntelliJ, VSC...)
