@@ -46,17 +46,16 @@ What is actually in work?
   * Formatting on save
   * Formatting and validation by maven
 
-Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open)
-* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
-
-### Update Dependencies
-* Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
+* [Updates according to new dependency](https://github.com/project-husky/husky/issues/60) versions like HAPI FHIR, IPF, Spring-Boot ([Branch](https://github.com/project-husky/husky/tree/60-future-dependency-upgrades)).
   * HAPI FHIR 7.x should be ready
   * spring-boot 3.2.x
   * IPF 5.0-m1 (Is there still the [issue](https://issues.apache.org/jira/browse/CXF-8671)?
   * Will end in release 3.0.0 due to major changes in dependent frameworks
   * Timeline for Release? Depends on IPF/CXF - no date available.
+
+Issues:
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open)
+* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 ### Varia
 * TraceId for audit logs in work.
