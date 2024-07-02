@@ -59,7 +59,7 @@ Issues:
 * TraceId for audit logs in work.
 
 ### Next Release
-* release 2.4.2?? with open PRs?
+* release 2.4.2 with open PRs end of week KW27 05.07.2024
 
 ### Next Meeting
 September 3rd, 2024
