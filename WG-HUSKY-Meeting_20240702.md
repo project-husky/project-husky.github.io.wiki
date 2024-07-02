@@ -54,10 +54,9 @@ Issues:
 * Updates according to new dependency versions like HAPI FHIR, IPF, Spring-Boot.
   * HAPI FHIR 7.x should be ready
   * spring-boot 3.2.x
-  * IPF 5.x is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
-as soon as IPF will be ready we will start the migration.
+  * IPF 5.0-m1 (Is there still the [issue](https://issues.apache.org/jira/browse/CXF-8671)?
   * Will end in release 3.0.0 due to major changes in dependent frameworks
-  * Timeline for Release? Depends on IPF/CXF - not date available.
+  * Timeline for Release? Depends on IPF/CXF - no date available.
 
 ### Varia
 * TraceId for audit logs in work.
