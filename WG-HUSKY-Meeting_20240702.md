@@ -60,7 +60,7 @@ Issues:
 * TraceId for audit logs in work.
 
 ### Next Release
-* release v2.4.1 in pipeline, wating for [PR#130](https://github.com/project-husky/husky/pull/130)
+* release 2.4.2?? with open PRs?
 
 ### Next Meeting
 September 3rd, 2024
