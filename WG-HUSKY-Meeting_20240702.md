@@ -31,11 +31,10 @@
 
 ### Status/Work in Progress
 Release
-* latest release v[2.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.0) (May 16th, 2024)
+* latest release v[2.4.1](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.1) (June 6th, 2024)
 
 
 What is actually in work?
-* Timeout Configuration ([PR#130](https://github.com/project-husky/husky/pull/130))
 * [Code Formatting](https://github.com/project-husky/husky/issues/132): During migration of the project from ehealtConnector the documentation about the codestyle and codeformat is missing. The configuration of the codeformat and codecleanup (eclipse and maven plugin formatting) where removed! The formatting is still the same, because there was never a discussion about it. The main issue is the **_tab_** versus **_space_**. according to the formatting until now its **_tab_** with the equivalent of **_4 spaces_**. As PL, I will check for other possibilities - like maven plugin for formatting. Proposals are prettier-java and google-java-format. The requirements:
   * Usable in different IDE's (Eclipse, IntelliJ, VSC...)
   * Formatting on save
@@ -51,7 +50,7 @@ Issues:
   * spring-boot 3.2.x
   * IPF 5.x is still waiting because of blocker https://issues.apache.org/jira/browse/CXF-8671
 as soon as IPF will be ready we will start the migration.
-  * Will end in release 3.0.0 due to major changes in denpendent frameworks
+  * Will end in release 3.0.0 due to major changes in dependent frameworks
   * Timeline for Release? Depends on IPF/CXF - not date available.
 
 ### Varia
