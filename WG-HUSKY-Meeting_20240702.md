@@ -51,6 +51,10 @@ What is actually in work?
   * Will end in release 3.0.0 due to major changes in dependent frameworks
   * Timeline for Release? Depends on IPF/CXF - no date available.
 
+* Missing ValueSet Releases
+  * Last 2 releases are missing
+  * Next release yaml should be prepared
+
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
