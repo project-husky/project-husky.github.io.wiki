@@ -76,7 +76,7 @@ What is actually in work?
 
 
 ### Next Release
-* release 2.5.x on bug fixes...
+* release 2.5.3 on bug fixes, latest end of september.
 
 ### Next Meeting
 Oktober 1st, 2024
