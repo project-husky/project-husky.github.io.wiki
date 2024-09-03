@@ -29,7 +29,9 @@
 
 ### Status/Work in Progress
 Release
-* latest release v[2.4.1](https://github.com/project-husky/husky/releases/tag/husky-api-2.4.1) (June 6th, 2024)
+* latest release v[2.5.2](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.2) ( Sep 2nd, 2024)
+* v[2.5.1](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.1) ( Aug th, 2024)
+* v[2.5.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.0) ( Jul 5th, 2024)
 
 
 What is actually in work?
