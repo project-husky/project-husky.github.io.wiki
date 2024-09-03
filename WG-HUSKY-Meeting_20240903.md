@@ -52,29 +52,25 @@ Issues:
 
 What is actually in work?
 
-* [PR Update enum from value sets in eMed](https://github.com/project-husky/husky/pull/137)
-
-* [PR Fix initialization of eMed sections in Compositions](https://github.com/project-husky/husky/pull/136)
-
 * Integration Tests Release not yet done due to failing valueset tests. (Hint User Agent missing)
 
 * [Updates according to new dependency](https://github.com/project-husky/husky/issues/60) versions like HAPI FHIR, IPF, Spring-Boot ([Branch](https://github.com/project-husky/husky/tree/60-future-dependency-upgrades)).
   * HAPI FHIR 7.x should be ready
   * spring-boot 3.2.x
-  * IPF 5.0-m1 (Is there still the [issue](https://issues.apache.org/jira/browse/CXF-8671)?
+  * IPF 5.0-m2 (Is there still the [issue](https://issues.apache.org/jira/browse/CXF-8671)?
   * Will end in release 3.0.0 due to major changes in dependent frameworks
   * Timeline for Release? Depends on IPF/CXF - no date available.
+  * TraceId for audit logs in work in newest snapshot in IPF 5.
+  Timeline IPF Release 5 not yet fixed.
 
-* Missing ValueSet Releases
-  * Last 2 releases are missing
-  * Next release yaml should be prepared
-
-### Varia
-* TraceId for audit logs in work.
+* SNAPSHOT Repository problems should somehow solved.
 
 
 ### Next Release
 * release 2.5.3 on bug fixes, latest end of september.
+
+### Varia
+* Projectathon in Bern, HUSKY HandsOn table tuesday morning
 
 ### Next Meeting
 Oktober 1st, 2024
