@@ -39,6 +39,8 @@
 the PR will be merged (if reviewed and ok with the running tests) on the moment a next release will be done (perhaps together with other PR's.
 the HUSKY projectmanager (Roeland) will do this.
 
+### Formatting
+* is still open, sorry
 
 ### Status/Work in Progress
 Release
@@ -58,11 +60,6 @@ What is actually in work?
 
 * Integration Tests Release not yet done due to failing valueset tests. (Hint User Agent missing)
 
-* [Code Formatting](https://github.com/project-husky/husky/issues/132): During migration of the project from ehealtConnector the documentation about the codestyle and codeformat is missing. The configuration of the codeformat and codecleanup (eclipse and maven plugin formatting) where removed! The formatting is still the same, because there was never a discussion about it. The main issue is the **_tab_** versus **_space_**. according to the formatting until now its **_tab_** with the equivalent of **_4 spaces_**. As PL, I will check for other possibilities - like maven plugin for formatting. Proposals are prettier-java and google-java-format. The requirements:
-  * Usable in different IDE's (Eclipse, IntelliJ, VSC...)
-  * Formatting on save
-  * Formatting and validation by maven
-
 * [Updates according to new dependency](https://github.com/project-husky/husky/issues/60) versions like HAPI FHIR, IPF, Spring-Boot ([Branch](https://github.com/project-husky/husky/tree/60-future-dependency-upgrades)).
   * HAPI FHIR 7.x should be ready
   * spring-boot 3.2.x
@@ -73,8 +70,6 @@ What is actually in work?
 * Missing ValueSet Releases
   * Last 2 releases are missing
   * Next release yaml should be prepared
-
-
 
 ### Varia
 * TraceId for audit logs in work.
