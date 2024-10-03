@@ -78,7 +78,7 @@ What is actually in work?
 * release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178))
 
 ### Varia
-* 
+* Work open on the Service API for complete and correct functions of husky (projectathon issues ...)
 
 ### Next Meeting
 November 5th, 2024
