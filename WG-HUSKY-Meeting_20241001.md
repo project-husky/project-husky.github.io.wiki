@@ -64,7 +64,7 @@ What is actually in work?
   * TraceId for audit logs in work in newest snapshot in IPF 5.
   Timeline IPF Release 5 not yet fixed.
 
-* [CH-VACD & CH-CORE Implementation](https://github.com/project-husky/husky/issues/162)
+* [CH VACD & CH CORE Implementation](https://github.com/project-husky/husky/issues/162)
 
 * [XUA SimpleClient Encoding Problem on multiparted](https://github.com/project-husky/husky/issues/171)
 
