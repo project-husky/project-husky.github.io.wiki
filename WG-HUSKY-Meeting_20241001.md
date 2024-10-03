@@ -75,10 +75,10 @@ What is actually in work?
   * [CH VACD](https://github.com/project-husky/husky-handson-vacd)
 
 ### Next Release
-* release 2.5.3 on bug fixes.
+* release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178))
 
 ### Varia
-* Projectathon in Bern, HUSKY HandsOn table tuesday morning
+* 
 
 ### Next Meeting
 November 5th, 2024
