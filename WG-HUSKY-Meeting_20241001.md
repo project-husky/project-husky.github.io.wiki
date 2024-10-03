@@ -70,6 +70,9 @@ What is actually in work?
 
 * SNAPSHOT Repository problems should somehow solved.
 
+* Hands On Projects
+  * [CH EMED](https://github.com/project-husky/husky-handson-emed)
+  * [CH VACD](https://github.com/project-husky/husky-handson-vacd)
 
 ### Next Release
 * release 2.5.3 on bug fixes, latest end of september.
