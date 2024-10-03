@@ -48,7 +48,7 @@ Release
 * v[2.5.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.0) ( Jul 5th, 2024)
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (21 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (21 open, 5 bug, 11 enhancement, 2 maintenance, 2 question, 1 backlog)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (1 open)
 
 What is actually in work?
