@@ -57,11 +57,12 @@ What is actually in work?
 * [Updates according to new dependency](https://github.com/project-husky/husky/issues/60) versions like HAPI FHIR, IPF, Spring-Boot ([Branch](https://github.com/project-husky/husky/tree/60-future-dependency-upgrades)).
   * HAPI FHIR 7.x should be ready
   * spring-boot 3.2.x
-  * IPF 5.0-m3 <a href="https://github.com/oehf/ipf/issues/414" target="_blank">Upgrade Issue</a> (The [issue](https://issues.apache.org/jira/browse/CXF-8671) --> solved in [4.1.0](https://issues.apache.org/jira/issues/?jql=project+%3D+CXF+AND+fixVersion+%3D+4.1.0) is still in progress.) 
+  * IPF 5.0-m3 <a href="https://github.com/oehf/ipf/issues/414" target="_blank">Upgrade Issue</a> (The [issue](https://issues.apache.org/jira/browse/CXF-8671) --> solved in [4.1.0](https://issues.apache.org/jira/issues/?jql=project+%3D+CXF+AND+fixVersion+%3D+4.1.0) is still in progress. only affects async communitcation.)  
   * Will end in release 3.0.0 due to major changes in dependent frameworks
   * Timeline for Release? Depends on IPF/CXF - no date available.
-  * TraceId for audit logs in work in newest snapshot in IPF 5.
+  * TraceId for audit logs since 5.0-m2.
   Timeline IPF Release 5 not yet fixed.
+  Lets go for an update with 5.0-m3 to check the issues in HUSKY and solve them for a release 3.0.0. Date: ASAP
 
 * [CH VACD & CH CORE Implementation](https://github.com/project-husky/husky/issues/162)
 
