@@ -22,7 +22,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * August 6th, 2024 (08:00-08:30 CET): Canceled due to summer break
 * [September 3rd, 2024 (08:00-08:30 CET)](WG-HUSKY-Meeting_20240903)
 * [Oktober 3rd, 2024 (08:00-08:30 CET)](WG-HUSKY-Meeting_20241001)
-* November 5th, 2024 (08:00-08:30 CET)
+* [November 5th, 2024 (08:00-08:30 CET)](WG-HUSKY-Meeting_20241105)
 * December 3rd, 2024 (08:00-08:30 CET)
 
 ### [2023](WG-HUSKY-Meeting-2023)
