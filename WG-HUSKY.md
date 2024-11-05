@@ -15,6 +15,14 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * January 7th, 2025 (08:00-08:30 CET)
 * February 4th, 2025 (08:00-08:30 CET)
 * March 4th, 2025 (08:00-08:30 CET)
+* April 1st, 2025 (08:00-08:30 CET)
+* May 6th (08:00-08:30 CET)
+* June 3rd (08:00-08:30 CET)
+* July 1st (08:00-08:30 CET)
+* September 2nd (08:00-08:30 CET)
+* October 7th (08:00-08:30 CET)
+* November 4th (08:00-08:30 CET)
+* December 2nd (08:00-08:30 CET)
 
 
 ### [2024](WG-HUSKY-Meeting-2024)
