@@ -60,4 +60,4 @@ What is actually in work?
 * Updating CDA. Informations from et-innovations will follow.
 
 ### Next Meeting
-January 7th, 2025 (invitation 2025 follows)
+February 4th, 2025
