@@ -10,14 +10,17 @@
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
-* Daniel VAZQUEZ RIVERA (HUG) 
+* Daniel VAZQUEZ RIVERA (HUG)
+* Tanja Reiterer (et-innovations)
+
 
 ## Excused/Not available:
 * Oliver Egger (ahdis)
 * Christian Fuchs (Sopra Steria)
 * Claudiu Abrudan (Sopra Steria)
 * Andreas Schuler (ELGA)
-* Tanja Reiterer (et-innovations)
+
+
 
 ## Agenda
 * Status/Work in Progress
@@ -28,9 +31,8 @@
 
 ### Status/Work in Progress
 Release
+* latest release v3.0.1 - in publication
 * latest release v[2.5.2](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.2) ( Sep 2nd, 2024)
-* v[2.5.1](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.1) ( Aug th, 2024)
-* v[2.5.0](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.0) ( Jul 5th, 2024)
 
 Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open, 4 bug, 6 enhancement, 4 maintenance)
@@ -47,12 +49,15 @@ What is actually in work?
 
 * Work open on the Service API for complete and correct functions of husky (projectathon issues ...)
 
+* Development on develop-3.x (default) or for old stuff on develop-2.x.
+
 ### Next Release
 * release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178))
 
 ### Varia
 * Formatting is still open, sorry
-* 
+* Impfmodul has Husky 3.0.1
+* Updating CDA. Informations from et-innovations will follow.
 
 ### Next Meeting
-January 7th, 2025
+January 7th, 2025 (invitation 2025 follows)
