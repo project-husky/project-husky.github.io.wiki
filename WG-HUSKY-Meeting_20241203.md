@@ -11,13 +11,13 @@
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Daniel VAZQUEZ RIVERA (HUG) 
+
+## Excused/Not available:
 * Oliver Egger (ahdis)
 * Christian Fuchs (Sopra Steria)
 * Claudiu Abrudan (Sopra Steria)
 * Andreas Schuler (ELGA)
 * Tanja Reiterer (et-innovations)
-
-## Excused/Not available:
 
 ## Agenda
 * Status/Work in Progress
