@@ -1,5 +1,5 @@
-* January 7th, 2025 (08:00-08:30 CET)
-* February 4th, 2025 (08:00-08:30 CET)
+* [January 7th, 2025 (08:00-08:30 CET)](WG-HUSKY-Meeting-20250107)
+* [February 4th, 2025 (08:00-08:30 CET)](WG-HUSKY-Meeting-20250204)
 * March 4th, 2025 (08:00-08:30 CET)
 * April 1st, 2025 (08:00-08:30 CET)
 * May 6th (08:00-08:30 CET)
