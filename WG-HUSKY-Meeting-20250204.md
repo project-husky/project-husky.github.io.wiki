@@ -41,9 +41,9 @@ What is actually in work?
 
 * Development on develop-3.x (default) or for old stuff on develop-2.x.
 
-* Tomcat issues to be solved, Carole will create an Issue. Still no ticket opened?
+* Tomcat issues to be solved, Carole will create an Issue. Still no ticket opened (Carole)?
 
-* Work for PR to prepare release 2.5.3 in progress.
+* Work for PR to prepare release 2.5.3 in progress. (Daniel)
 
 ### Next Release
 * release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178)), Daniel will give more details for merging.
