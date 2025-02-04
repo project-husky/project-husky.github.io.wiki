@@ -55,4 +55,4 @@ What is actually in work?
 * IPF release Candidate 2 is out. Planned release in February -> branch with RC2 for preparation. Release 5.0 will be available during february.
 
 ### Next Meeting
-March 4th, 2025
+April 1st, 2025
