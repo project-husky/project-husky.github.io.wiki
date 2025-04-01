@@ -51,4 +51,4 @@ What is actually in work?
 * Requesting the missing people for joining the meetings. time/day?
 
 ### Next Meeting
-June 6th, 2025
+June 63rd, 2025
