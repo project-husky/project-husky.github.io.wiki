@@ -50,4 +50,4 @@ What is actually in work?
 * Requesting the missing people for joining the meetings. time/day?
 
 ### Next Meeting
-Mai 6th, 2025
+[Mai 6th, 2025](WG-HUSKY-Meeting-20250506)
