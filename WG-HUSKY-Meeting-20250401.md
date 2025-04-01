@@ -7,17 +7,15 @@
 
 ## Presence:
 * Roeland Luykx (RALY GmbH)
-* Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Carole Kaiser (eHealth Suisse)
-* Tanja Reiterer (et-innovations)
-* Oliver Egger (ahdis)
-* Christian Fuchs (Sopra Steria)
-* Claudiu Abrudan (Sopra Steria)
-* Andreas Schuler (ELGA)
 
 ## Excused/Not available:
+* Dmytro Rud (IPF Developer, adesso)
+* Tanja Reiterer (et-innovations)
+* Oliver Egger (ahdis)
+* Andreas Schuler (ELGA)
 
 ## Agenda
 * Status/Work in Progress
@@ -37,23 +35,19 @@ Issues:
 
 What is actually in work?
 
-* Update develop-3.x to IPF 5.0
-
+* Update develop-3.x to IPF 5.0.0
 * Work open on the Service API for complete and correct functions of husky (projectathon issues ...) [Issue 119](https://github.com/project-husky/husky/issues/119)
-
-* Development on develop-3.x (default) or for old stuff on develop-2.x.
-
-* Impfmodul has Husky 3.0.2 -> Isssues with tomcat. Carole will create an Issue. ticket (Carole)?
-
 * Work for PR to prepare release 2.5.3 in progress. [Issue 216](https://github.com/project-husky/husky/issues/216) (Daniel)
 
 ### Next Release
-* release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178)), Daniel will give more details for merging.
-* release 3.1.0 with IPF 5.0.0 + including other fixed/merged issues
+* release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178)), Daniel will give more details for merging (see #216).
+* release 3.1.0 with IPF 5.0.0 + including other fixed/merged issues (see #216 port to 3.x)
 
 ### Varia
 * Formatting is still open
 * Updating CDA. Informations from et-innovations will follow.
+* IHE Board - reducing budget, discussion on the strategic road.
+* Requesting the missing people for joining the meetings. time/day?
 
 ### Next Meeting
 Mai 6th, 2025
