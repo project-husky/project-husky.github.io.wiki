@@ -47,7 +47,6 @@ What is actually in work?
 ### Varia
 * Formatting is still open
 * Updating CDA. Informations from et-innovations will follow.
-* IHE Board - reducing budget, discussion on the strategic road.
 * Requesting the missing people for joining the meetings. time/day?
 
 ### Next Meeting
