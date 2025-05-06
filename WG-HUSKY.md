@@ -17,7 +17,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * March 4th, 2025 (08:00-08:30 CET) Canceled
 * [April 1st, 2025 (08:00-08:30 CET)](WG-HUSKY-Meeting-20250401)
 * [May 6th (08:00-08:30 CET)](WG-HUSKY-Meeting-20250506)
-* June 3rd (08:00-08:30 CET)
+* [June 3rd (08:00-08:30 CET)](WG-HUSKY-Meeting-20250603)
 * July 1st (08:00-08:30 CET)
 * September 2nd (08:00-08:30 CET)
 * October 7th (08:00-08:30 CET)
