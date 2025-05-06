@@ -19,11 +19,14 @@
 
 
 ## Agenda
+* Meeting Time
 * Status/Work in Progress
 * Varia
 * Next Release
 * Next Meeting
 
+### Meeting Time
+* Requesting to Andreas Schuler and Tanja 
 
 ### Status/Work in Progress
 Release
@@ -35,8 +38,7 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 What is actually in work?
-* Requesting the missing people for joining the meetings. **Request sent, Responses open.**
-* Update develop-3.x to IPF 5.0.0. OWASP Check Results in work [PR](https://github.com/project-husky/husky/pull/244).
+* Update develop-3.x to IPF 5.0.0. OWASP Check Results done [PR](https://github.com/project-husky/husky/pull/244).
 * Work open on the Service API for complete and correct functions of husky (projectathon issues ...) [Issue 119](https://github.com/project-husky/husky/issues/119). **Is this still ToDo?**
 * Work for PR to prepare release 2.5.3 in seems finished. 
 
