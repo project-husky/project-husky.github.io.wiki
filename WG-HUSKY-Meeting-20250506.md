@@ -31,14 +31,14 @@ Release
 * latest release v[2.5.2](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.2) ( Sep 2nd, 2024)
 
 Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (11 open, 4 bug, 5 enhancement, 2 maintenance)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (10 open, 4 bug, 5 enhancement, 2 maintenance)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 What is actually in work?
-
-* Update develop-3.x to IPF 5.0.0
-* Work open on the Service API for complete and correct functions of husky (projectathon issues ...) [Issue 119](https://github.com/project-husky/husky/issues/119)
-* Work for PR to prepare release 2.5.3 in progress. [Issue 216](https://github.com/project-husky/husky/issues/216) (Daniel)
+* Requesting the missing people for joining the meetings. **Request sent, Responses open.**
+* Update develop-3.x to IPF 5.0.0. OWASP Check Results in work [PR](https://github.com/project-husky/husky/pull/244).
+* Work open on the Service API for complete and correct functions of husky (projectathon issues ...) [Issue 119](https://github.com/project-husky/husky/issues/119). **Is this still ToDo?**
+* Work for PR to prepare release 2.5.3 in seems finished. 
 
 ### Next Release
 * release 2.5.3 on bug fixes (with [issue](https://github.com/project-husky/husky/issues/178)), Daniel will give more details for merging (see #216).
@@ -46,8 +46,7 @@ What is actually in work?
 
 ### Varia
 * Formatting is still open
-* Updating CDA. Informations from et-innovations will follow.
-* Requesting the missing people for joining the meetings. time/day?
+
 
 ### Next Meeting
-June 63rd, 2025
+June 3rd, 2025
