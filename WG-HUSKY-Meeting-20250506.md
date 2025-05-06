@@ -26,7 +26,9 @@
 * Next Meeting
 
 ### Meeting Time
-* Requesting to Andreas Schuler and Tanja 
+Requesting to Andreas Schuler and Tanja. For Tanja a time after 08:30 would be better.
+Andreas was not aware the meeting still continued -> refresher will be sent.
+
 
 ### Status/Work in Progress
 Release
