@@ -1,4 +1,4 @@
-# Meeting Workgroup Husky (June 6rd, 2025, 08:30-09:00 CET/CEST)
+# Meeting Workgroup Husky (June 3rd, 2025, 08:30-09:00 CET/CEST)
 
 !!! DRAFT !!!
 
@@ -9,14 +9,13 @@
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Carole Kaiser (eHealth Suisse)
-* Dmytro Rud (IPF Developer, adesso)
-* Tanja Reiterer (et-innovations)
-* Quentin Ligier (ahdis ag)
 * Andreas Schuler (ELGA)
 
 ## Excused/Not available:
 * Oliver Egger (ahdis)
-
+* Quentin Ligier (ahdis ag)
+* Dmytro Rud (IPF Developer, adesso)
+* Tanja Reiterer (et-innovations)
 
 
 ## Agenda
@@ -35,17 +34,17 @@ Issues:
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 What is actually in work?
-* Integration Project ist failing due to changes in test environment - missing refencing document. Has to be fixed with special SIM.
+* Integration Project ist failing due to changes in test environment - missing refencing document. Has to be fixed with special SIM on reference environment.
 * Austria updating to version 3. then more extensions for austria (vaccinations)
 * CH-VACD is aligned with latest branch and ongoing
+* New version of SNOMED CT Swiss Edition begin of june, 9th 2025 -> updates of the valuesets.
 
 ### Next Release
 * release 3.2.0 with latest EPR metadata of june 2025
 
 ### Varia
 * Formatting is still open
-* Carole: i14y platform with API.
-
+* Carole: i14y platform with API. Based on the version 202306. Update in progress.
 
 ### Next Meeting
 July 1st, 2025
