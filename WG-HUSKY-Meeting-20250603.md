@@ -48,4 +48,4 @@ What is actually in work?
 
 
 ### Next Meeting
-July 3rd, 2025
+July 1st, 2025
