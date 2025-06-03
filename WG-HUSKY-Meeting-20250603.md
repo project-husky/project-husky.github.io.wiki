@@ -1,7 +1,5 @@
 # Meeting Workgroup Husky (June 3rd, 2025, 08:30-09:00 CET/CEST)
 
-!!! DRAFT !!!
-
 ## Access:
 [Google Meet](https://meet.google.com/ivp-yish-qwc)
 
