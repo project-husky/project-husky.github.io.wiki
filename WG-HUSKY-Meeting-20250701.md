@@ -39,6 +39,7 @@
 * Austria updating to version 3. then more extensions for austria (vaccinations). still fixing bugs.
 * CH-VACD is aligned with latest branch and ongoing. 
 * New version of SNOMED CT Swiss Edition begin of june, 7th 2025 -> [updates of the valuesets](https://github.com/project-husky/husky/issues/261)??
+The [Release](https://mlds.ihtsdotools.org/#/viewReleases/viewRelease/726100) is published and on [Confluence](https://confluence.ihtsdotools.org/display/RMT/SNOMED+CT+Managed+Service+-+Switzerland+Extension+PRODUCTION+Release+Notes+-+June+2025) you find details about what changed.
 * Implememtation of the [PMLC conversion to eMediplan CHMED16A](https://github.com/project-husky/husky/issues/262)
 
 ### Next Release
