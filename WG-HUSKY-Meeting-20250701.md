@@ -49,4 +49,5 @@
 * Carole: i14y platform with API. Based on the version 202306. Update in progress.
 
 ### Next Meeting
-September 2nd, 2025
+* There is no meeting in August 2025!
+* September 2nd, 2025
