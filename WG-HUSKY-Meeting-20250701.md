@@ -39,7 +39,7 @@
 #### What is actually in work?
 * Integration Project ist failing due to changes in test environment - missing refencing document. Has to be fixed with special SIM on reference environment. 
 * Austria updating to version 3. then more extensions for austria (vaccinations)
-* CH-VACD is aligned with latest branch and ongoing. Testing at PAT is registered by RALY GmbH.
+* CH-VACD is aligned with latest branch and ongoing.
 * New version of SNOMED CT Swiss Edition begin of june, 9th 2025 -> [updates of the valuesets](https://github.com/project-husky/husky/issues/261)??
 
 ### Next Release
