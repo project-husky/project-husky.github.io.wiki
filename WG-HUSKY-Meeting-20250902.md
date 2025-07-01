@@ -58,5 +58,4 @@
 * eHealth Suisse is tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
 
 ### Next Meeting
-* There is no meeting in August 2025!
-* September 2nd, 2025
+* Oktober 7th, 2025
