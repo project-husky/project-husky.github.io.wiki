@@ -19,8 +19,9 @@
 
 ## Agenda
 * Status/Work in Progress
-* Varia
 * Next Release
+* Projectathon
+* Varia
 * Next Meeting
 
 ### Status/Work in Progress
@@ -43,6 +44,12 @@
 
 ### Next Release
 * release 3.2.0 with latest EPR metadata of june 2025
+
+### Projectathon
+* The ch-vacd implementation will be tested by RALY GmbH
+* The HUSKY Communication (IHE profiles) will be used in a implementation by RALY GmbH
+* other?
+
 
 ### Varia
 * Formatting is still open
