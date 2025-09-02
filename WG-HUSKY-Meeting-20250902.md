@@ -9,13 +9,15 @@
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Carole Kaiser (eHealth Suisse)
-* Quentin Ligier (ahdis ag)
 * Dmytro Rud (IPF Developer, adesso)
-* Tanja Reiterer (et-innovations)
-* Oliver Egger (ahdis)
-* Andreas Schuler (ELGA)
+* Quentin Ligier (ahdis ag)
 
 ## Excused/Not available:
+
+* Oliver Egger (ahdis)
+* Andreas Schuler (ELGA)
+* Tanja Reiterer (et-innovations)
+
 
 ## Agenda
 * Status/Work in Progress
@@ -34,22 +36,22 @@
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### IPF:
-* Releases 5.1 is published end of august.
+* Releases 5.1.0 is published end of august 26th, 2025.
 
 #### What is actually in work?
+* Migration to IPF 5.1.0 including spring-boot 3.5.5.
 * Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
-* Austria updating to version 3. then more extensions for austria (vaccinations). still fixing bugs.
-* CH-VACD is aligned with latest ballot version of CH-VACD.
-* New version of SNOMED CT Swiss Edition begin of june, 7th 2025 -> [updates of the valuesets](https://github.com/project-husky/husky/issues/261)??
+* CH-VACD is aligned with latest ballot version of CH-VACD. Implemented and Merged.
 * Implememtation of the [PMLC conversion to eMediplan CHMED16A](https://github.com/project-husky/husky/issues/262)
+* Implementation of the [CH-EMED-EPR - PML](https://github.com/project-husky/husky/issues/273)
 
 ### Next Release
-* release 3.2.0 Friday Sep 5th, 2025: IPF 5.1.0, CH-VACD and other fixes
+* Release 3.2.0 Friday Sep 5th, 2025: IPF 5.1.0, CH-VACD and other fixes.
 
 ### Projectathon
 * The ch-vacd implementation will be tested by RALY GmbH
 * The HUSKY Communication (IHE profiles) will be used in a implementation by RALY GmbH
-* VaccinationModul with focus on the format.
+* VaccinationModul with focus on the format, updated to last version of HUSKY
 * HUG tests ch-emed.
 
 ### Varia
