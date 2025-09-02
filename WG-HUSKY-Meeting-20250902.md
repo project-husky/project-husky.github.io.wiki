@@ -53,7 +53,6 @@
 * HUG tests ch-emed.
 
 ### Varia
-* Formatting is still open
 * Carole: [i14y platform](https://www.i14y.admin.ch/en/catalog/datasets/EPD_Metadaten/datastructure) with API. Based on the version 202406. Mapping for DocumentEntry.classCode_DocumentEntry.typeCode_mapping und HCProfessional.hcProfessionSpecialisationMap is missing, not yet possible to set in i14y platform. more information see:
 * * Tutorial für Nutzung API: [I14Y-ch/tutorials](https://github.com/I14Y-ch/tutorials)
 * * Swagger Public API: [I14Y Console Public](https://apiconsole.i14y.admin.ch/public/v1/index.html)
