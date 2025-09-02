@@ -44,7 +44,7 @@
 * Implememtation of the [PMLC conversion to eMediplan CHMED16A](https://github.com/project-husky/husky/issues/262)
 
 ### Next Release
-* release 3.2.0 in the next days with: IPF 5.1.0, CH-VACD, 
+* release 3.2.0 Friday Sep 5th, 2025: IPF 5.1.0, CH-VACD and other fixes
 
 ### Projectathon
 * The ch-vacd implementation will be tested by RALY GmbH
