@@ -49,11 +49,8 @@
 
 
 ### Varia
-* Carole: [i14y platform](https://www.i14y.admin.ch/en/catalog/datasets/EPD_Metadaten/datastructure) with API. Based on the version 202406. Mapping for DocumentEntry.classCode_DocumentEntry.typeCode_mapping und HCProfessional.hcProfessionSpecialisationMap is missing, not yet possible to set in i14y platform. more information see:
-* * Tutorial für Nutzung API: [I14Y-ch/tutorials](https://github.com/I14Y-ch/tutorials)
-* * Swagger Public API: [I14Y Console Public](https://apiconsole.i14y.admin.ch/public/v1/index.html)
-* * Public API Dokumentation: [tutorials/content/Public API's documentation.ipynb at main · I14Y-ch/tutorials](https://github.com/I14Y-ch/tutorials/blob/main/content/Public%20API's%20documentation.ipynb)
 * eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
+* Changes and Fixes from ELGA/et-innovation
 
 ### Next Meeting
-* November 4th, 2025, 08:30 CEST
+* November 4th, 2025, 08:30 CET
