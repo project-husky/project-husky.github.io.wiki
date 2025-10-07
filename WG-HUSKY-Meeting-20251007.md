@@ -37,7 +37,7 @@
 * Open [check-issue-done](https://github.com/project-husky/husky/issues?q=is%3Aissue%20state%3Aopen%20label%3Acheck-issue-done) with not clear state
 * Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
 * Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
- 
+* Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292) 
 
 ### Next Release
 * Release 3.3.0 with extended HUSKY service. Date open.
