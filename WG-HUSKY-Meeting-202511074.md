@@ -1,0 +1,1 @@
+# Meeting Workgroup Husky (November 4th, 2025, 08:30-09:00 CET/CEST)
