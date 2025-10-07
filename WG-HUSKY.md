@@ -22,7 +22,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * August 5th, No meeting due to summer break!
 * [September 2nd (08:30-09:00 CEST)](WG-HUSKY-Meeting-20250902)
 * [October 7th (08:30-09:00 CEST)](WG-HUSKY-Meeting-20251007)
-* November 4th (08:30-09:00 CET)
+* [November 4th (08:30-09:00 CET)](WG-HUSKY-Meeting-202511074)
 * December 2nd (08:30-09:00 CET)
 
 
