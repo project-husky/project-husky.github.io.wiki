@@ -1,1 +1,56 @@
 # Meeting Workgroup Husky (November 4th, 2025, 08:30-09:00 CET/CEST)
+
+!!! DRAFT !!!
+
+## Access:
+[Google Meet](https://meet.google.com/ivp-yish-qwc)
+
+## Presence:
+* Roeland Luykx (RALY GmbH)
+* Daniel VAZQUEZ RIVERA (HUG)
+* Carole Kaiser (eHealth Suisse)
+* Dmytro Rud (IPF Developer, adesso)
+* Quentin Ligier (ahdis ag)
+* Tanja Reiterer (et-innovations)
+* Oliver Egger (ahdis)
+* Andreas Schuler (ELGA)
+
+## Excused/Not available:
+
+## Agenda
+* Status/Work in Progress
+* Next Release
+* Projectathon
+* Varia
+* Next Meeting
+
+### Status/Work in Progress
+#### Release
+* latest release v[3.2.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.0) - published Oktober 3rd, 2025
+* latest release v[2.5.3](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.3) - published Mai 13th, 2025
+
+#### Issues:
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open, 4 bug, 7 enhancement, 2 maintenance)
+* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
+
+#### What is actually in work?
+* Open [check-issue-done](https://github.com/project-husky/husky/issues?q=is%3Aissue%20state%3Aopen%20label%3Acheck-issue-done) with not clear state
+* Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
+* Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
+* Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292) 
+
+### Next Release
+* Release 3.3.0 with extended HUSKY service. Date open.
+
+### Projectathon
+* The ch-vacd implementation tested and fixed (RALY GmbH)
+* VaccinationModul with focus on the format, updated to last version of HUSKY?
+* The ch-emed implementation tested and fixed (HUG)
+
+
+### Varia
+* eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
+* Changes and Fixes from ELGA/et-innovation
+
+### Next Meeting
+* December 2nd, 2025, 08:30 CET
