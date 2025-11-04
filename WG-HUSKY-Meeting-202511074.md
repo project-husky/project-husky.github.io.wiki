@@ -12,6 +12,7 @@
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
 * Christoph Rieger (et-innovations)
+* Emanuel Reiterer (et-innovations)
 * Andreas Schuler (ELGA)
 
 ## Excused/Not available:
@@ -38,10 +39,11 @@
 * Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
 * Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
 * Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292) 
+* et-innovations/ELGA: Generator for LabFinding CDA
+* et-innovations/ELGA: OpenMCP Library to Version 9. Upgrade to Husky 3 but with opensaml conflict opensaml v4/v5. Check for HUSKY with opensaml v4?
 
 ### Next Release
-* Release 3.3.0 with extended HUSKY service. Date open.
-
+* Release 3.2x with opensaml V4?
 
 ### Varia
 * eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
