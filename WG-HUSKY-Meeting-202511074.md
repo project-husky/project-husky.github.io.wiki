@@ -46,8 +46,9 @@
 * Release 3.2x with opensaml V4?
 
 ### Varia
+* IHE sent out a [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z) for feedback. Please fill out!
 * eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
-* Changes and Fixes from ELGA/et-innovation
+
 
 ### Next Meeting
 * December 2nd, 2025, 08:30 CET
