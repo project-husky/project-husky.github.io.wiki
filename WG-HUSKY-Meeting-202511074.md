@@ -42,11 +42,6 @@
 ### Next Release
 * Release 3.3.0 with extended HUSKY service. Date open.
 
-### Projectathon
-* The ch-vacd implementation tested and fixed (RALY GmbH)
-* VaccinationModul with focus on the format, updated to last version of HUSKY?
-* The ch-emed implementation tested and fixed (HUG)
-
 
 ### Varia
 * eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
