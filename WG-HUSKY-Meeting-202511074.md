@@ -21,7 +21,6 @@
 ## Agenda
 * Status/Work in Progress
 * Next Release
-* Projectathon
 * Varia
 * Next Meeting
 
