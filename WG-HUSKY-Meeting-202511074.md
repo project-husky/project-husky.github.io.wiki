@@ -30,7 +30,7 @@
 * latest release v[2.5.3](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.3) - published Mai 13th, 2025
 
 #### Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open, 4 bug, 7 enhancement, 2 maintenance)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (11 open, 3 bug, 6 enhancement, 2 maintenance)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
