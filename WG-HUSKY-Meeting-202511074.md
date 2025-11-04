@@ -11,11 +11,12 @@
 * Carole Kaiser (eHealth Suisse)
 * Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
-* Tanja Reiterer (et-innovations)
-* Oliver Egger (ahdis)
+* Christoph Rieger (et-innovations)
 * Andreas Schuler (ELGA)
 
 ## Excused/Not available:
+* Oliver Egger (ahdis)
+* Tanja Reiterer (et-innovations)
 
 ## Agenda
 * Status/Work in Progress
