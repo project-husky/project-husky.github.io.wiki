@@ -25,7 +25,7 @@
 
 ### Status/Work in Progress
 #### Release
-* latest release v[3.2.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.0) - published Oktober 3rd, 2025
+* latest release v[3.2.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.0) - published October 3rd, 2025
 * latest release v[2.5.3](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.3) - published Mai 13th, 2025
 
 #### Issues:
