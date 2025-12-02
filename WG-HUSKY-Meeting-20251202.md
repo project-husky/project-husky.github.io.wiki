@@ -9,15 +9,15 @@
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Carole Kaiser (eHealth Suisse)
-* Dmytro Rud (IPF Developer, adesso)
 * Quentin Ligier (ahdis ag)
-* Christoph Rieger (et-innovations)
-* Emanuel Reiterer (et-innovations)
-* Andreas Schuler (ELGA)
 
 ## Excused/Not available:
 * Oliver Egger (ahdis)
 * Tanja Reiterer (et-innovations)
+* Dmytro Rud (IPF Developer, adesso)
+* Christoph Rieger (et-innovations)
+* Emanuel Reiterer (et-innovations)
+* Andreas Schuler (ELGA)
 
 ## Agenda
 * Status/Work in Progress
@@ -36,7 +36,6 @@
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
-* Open [check-issue-done](https://github.com/project-husky/husky/issues?q=is%3Aissue%20state%3Aopen%20label%3Acheck-issue-done) with not clear state
 * Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
 * Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
 * Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292) 
@@ -48,8 +47,6 @@
 
 ### Varia
 * IHE sent out a [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z) for feedback. Please fill out!
-* eHealth Suisse tries to priorize the transactions for a PIS to have some roadmap about the project in the future.
-
 
 ### Next Meeting
 * January 6th, 2026, 08:30 CET
