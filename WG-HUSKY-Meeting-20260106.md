@@ -3,7 +3,7 @@
 !!! DRAFT !!!
 
 ## Access:
-[Google Meet](https://meet.google.com/ivp-yish-qwc)
+[Google Meet](https://meet.google.com/kid-dtrm-kmk)
 
 ## Presence:
 * Roeland Luykx (RALY GmbH)
