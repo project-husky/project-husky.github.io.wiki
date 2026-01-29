@@ -20,16 +20,23 @@
 ## Excused/Not available:
 
 ## Agenda
+* Admin
 * Status/Work in Progress
 * Next Release
 * Varia
 * Next Meeting
+
+### Admin
+* Informations about Survey
+* Husky Meetings
 
 ### Status/Work in Progress
 #### Release
 * latest release v[3.2.1-OS4](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.1-OS4) - published November 20th 2025
 * latest release v[3.2.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.0) - published October 3rd, 2025
 * latest release v[2.5.3](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.3) - published Mai 13th, 2025
+
+
 
 #### Issues:
 * [Husky Api Issues](https://github.com/project-husky/husky/issues) (12 open, 3 bug, 6 enhancement, 3 maintenance)
