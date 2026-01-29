@@ -27,7 +27,7 @@
 * Next Meeting
 
 ### Admin
-* Informations about Survey
+* Informations about Survey  [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z)
 * Husky Meetings
 
 ### Status/Work in Progress
@@ -53,7 +53,6 @@
 * Release 3.2.x?
 
 ### Varia
-* IHE sent out a [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z) for feedback. Please fill out!
 
 ### Next Meeting
 * March 3rd, 2026, 08:30 CET
