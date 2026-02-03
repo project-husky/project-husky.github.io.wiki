@@ -28,6 +28,7 @@
 
 ### Admin
 * Informations about Survey  [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z)
+  * Responses only from contributers
 * Husky Meetings
 
 ### Status/Work in Progress
@@ -43,7 +44,7 @@
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
-* Integration Project is failing due to changes in test environment - missing referencing document. Has to be fixed with special SIM on reference environment.
+* Integration Test Project: A separate simulater on the reference environment is in deployment and tests will be updated.
 * Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
 * Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292) 
 * et-innovations/ELGA: Generator for LabFinding CDA
