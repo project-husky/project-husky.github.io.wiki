@@ -69,4 +69,4 @@
 * IPF: no activity since release in december.
 
 ### Next Meeting
-* April 7th, 2026 (08:30-09:00 CET)
+* June 2nd, 2026 (08:30-09:00 CET)
