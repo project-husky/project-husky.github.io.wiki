@@ -37,6 +37,10 @@
 * Husky Meetings
   * 2/3 ok, 1/3 too frequently
   * Proposal to hold meeting only bi-monthly
+    * April 7th, 2026 (08:30-09:00 CET)
+    * June 2nd, 2026 (08:30-09:00 CET)
+    * September 1st, 2026 (08:30-09:00 CET)
+    * November 3th, 2026 (08:30-09:00 CET)
 
 ### Status/Work in Progress
 #### Release
@@ -53,14 +57,15 @@
 * Integration Test Project: A separate xdstools simulator on the reference environment is in deployment and tests will be updated.
 * Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
   * work stopped.
-* Work on eMediplan PDF creation [#292](https://github.com/project-husky/husky/issues/292)
-* et-innovations/ELGA: Generator for LabFinding CDA
-* et-innovations/ELGA: OpenMCP Library to Version 9. Upgrade to Husky 3 but with opensaml conflict opensaml v4/v5. Check for HUSKY with opensaml v4?
+* Work on eMediplan PDF creation - bugfixing
+* et-innovations/ELGA: Working on vaccination updates. Husky upgrades are ongoing.
 
 ### Next Release
-* Release 3.2.x?
+* Release 3.2.x: After bugfixing and further issues of CH-EMED are solved.
 
 ### Varia
+* Work on the official swiss terminology server started (project digisanté). First version will be available around september (digital projectathon).
+* IPF: no activity since release in december.
 
 ### Next Meeting
-* March 3rd, 2026, 08:30 CET
+* April 7th, 2026 (08:30-09:00 CET)
