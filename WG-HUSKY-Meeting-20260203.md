@@ -10,14 +10,15 @@
 * Daniel VAZQUEZ RIVERA (HUG)
 * Carole Kaiser (eHealth Suisse)
 * Quentin Ligier (ahdis ag)
-* Oliver Egger (ahdis)
 * Tanja Reiterer (et-innovations)
 * Dmytro Rud (IPF Developer, adesso)
-* Christoph Rieger (et-innovations)
-* Emanuel Reiterer (et-innovations)
-* Andreas Schuler (ELGA)
+* Clara Hochrainer (ELGA)
 
 ## Excused/Not available:
+* Oliver Egger (ahdis)
+* Andreas Schuler (ELGA)
+* Christoph Rieger (et-innovations)
+* Emanuel Reiterer (et-innovations)
 
 ## Agenda
 * Admin
@@ -27,12 +28,12 @@
 * Next Meeting
 
 ### Admin
-* Informations about Survey  [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z)
-  * Responses only from contributers
+* Informations about Survey [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z)
+  * Responses only from contributors
   * Satisfaction in medium range.
   * Lack of usage and contributions
   * Not easy to take out message for strategic decisions
-  * Releaseplanning
+  * Release planning
 * Husky Meetings
   * 2/3 ok, 1/3 too frequently
   * Proposal to hold meeting only bi-monthly
