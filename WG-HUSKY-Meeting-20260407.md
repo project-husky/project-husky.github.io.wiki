@@ -35,7 +35,7 @@
 
 
 #### Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (14 open, 3 bug, 8 enhancement, 3 maintenance)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (13 open, 3 bug, 7 enhancement, 3 maintenance)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
