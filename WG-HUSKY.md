@@ -15,7 +15,7 @@ If you'd like to take part of the WG Husky write an e-mail to [husky@ihe-suisse.
 * [January 6th, 2026 (08:30-09:00 CET)](WG-HUSKY-Meeting-20260106) canceled
 * [February 3rd, 2026 (08:30-09:00 CET)](WG-HUSKY-Meeting-20260203)
 * [April 7th, 2026 (08:30-09:00 CET)](WG-HUSKY-Meeting-20260407)
-* June 2nd, 2026 (08:30-09:00 CET)
+* [June 2nd, 2026 (08:30-09:00 CET)](WG-HUSKY-Meeting-20260602)
 * September 1st, 2026 (08:30-09:00 CET)
 * November 3th, 2026 (08:30-09:00 CET)
 
