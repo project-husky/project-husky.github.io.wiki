@@ -8,8 +8,10 @@
 ## Presence:
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
-* Carole Kaiser (eHealth Suisse)
 * Quentin Ligier (ahdis ag)
+
+## Excused/Not available:
+* Carole Kaiser (eHealth Suisse)
 * Tanja Reiterer (et-innovations)
 * Dmytro Rud (IPF Developer, adesso)
 * Clara Hochrainer (ELGA)
@@ -17,9 +19,6 @@
 * Andreas Schuler (ELGA)
 * Christoph Rieger (et-innovations)
 * Emanuel Reiterer (et-innovations)
-
-## Excused/Not available:
-
 
 ## Agenda
 * Status/Work in Progress
@@ -41,7 +40,7 @@
 #### What is actually in work?
 * Integration Test Project: Updated, but still not always stable.
 * Work on eMediplan PDF creation - bugfixing
-* Maintenance: dependency updates
+* Maintenance: dependency updates done
 
 ### Next Release
 * Release 3.2.x: After bugfixing and further issues of CH-EMED are solved.
