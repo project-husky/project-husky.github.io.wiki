@@ -35,13 +35,11 @@
 
 
 #### Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (18 open, 6 bug, 7 enhancement, 5 maintenance)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (14 open, 3 bug, 8 enhancement, 3 maintenance)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
-* Integration Test Project: A separate xdstools simulator on the reference environment is in deployment and tests will be updated.
-* Extend functions of HUSKY service - additional xds stored queries, RMU, XDSi [Issue 294](https://github.com/project-husky/husky/issues/294)
-  * work stopped.
+* Integration Test Project: Updated, but still not always stable.
 * Work on eMediplan PDF creation - bugfixing
 * et-innovations/ELGA: Working on vaccination updates. Husky upgrades are ongoing.
 
