@@ -50,4 +50,4 @@
 
 
 ### Next Meeting
-* June 2nd, 2026 (08:30-09:00 CET)
+* September 1st, 2026 (08:30-09:00 CET)
