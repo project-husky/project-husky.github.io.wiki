@@ -41,14 +41,13 @@
 #### What is actually in work?
 * Integration Test Project: Updated, but still not always stable.
 * Work on eMediplan PDF creation - bugfixing
-* et-innovations/ELGA: Working on vaccination updates. Husky upgrades are ongoing.
+* Maintenance: dependency updates
 
 ### Next Release
 * Release 3.2.x: After bugfixing and further issues of CH-EMED are solved.
 
 ### Varia
-* Work on the official swiss terminology server started (project digisanté). First version will be available around september (digital projectathon).
-* IPF: no activity since release in december.
+
 
 ### Next Meeting
 * June 2nd, 2026 (08:30-09:00 CET)
