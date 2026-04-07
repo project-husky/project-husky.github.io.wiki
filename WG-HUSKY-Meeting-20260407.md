@@ -22,32 +22,16 @@
 
 
 ## Agenda
-* Admin
 * Status/Work in Progress
 * Next Release
 * Varia
 * Next Meeting
 
-### Admin
-* Informations about Survey [questionnaire](https://www.surveymonkey.com/r/5DGHK6Z)
-  * Responses only from contributors
-  * Satisfaction in medium range.
-  * Lack of usage and contributions
-  * Not easy to take out message for strategic decisions
-  * Release planning
-* Husky Meetings
-  * 2/3 ok, 1/3 too frequently
-  * Proposal to hold meeting only bi-monthly
-    * April 7th, 2026 (08:30-09:00 CET)
-    * June 2nd, 2026 (08:30-09:00 CET)
-    * September 1st, 2026 (08:30-09:00 CET)
-    * November 3th, 2026 (08:30-09:00 CET)
-
 ### Status/Work in Progress
 #### Release
 * latest release v[3.2.1-OS4](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.1-OS4) - published November 20th 2025
 * latest release v[3.2.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.0) - published October 3rd, 2025
-* latest release v[2.5.3](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.3) - published Mai 13th, 2025
+* latest release v[2.5.4](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.4) - published March 19th, 2026
 
 
 #### Issues:
