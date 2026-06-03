@@ -28,7 +28,8 @@
 * Next Meeting
 
 ### Strategic Info
-IHE-Suisse wishes to have a closer contact to the using community. So CARA with Pedro will take over the lead especially to have more visibility and usage of HUSKY.
+IHE-Suisse wishes to have a closer contact to the using community. So CARA with Pedro will take over the lead especially to have more visibility and usage of HUSKY as a strategic measure.
+Coordination and maintenance work on the code will stay at RALY GmbH with Roeland.
 
 
 ### Status/Work in Progress
