@@ -1,4 +1,4 @@
-# Meeting Workgroup Husky (June 2nd, 2026, 08:30-09:00 CET)
+# Meeting Workgroup Husky (June 3rd, 2026, 08:30-09:00 CET)
 
 !!! DRAFT !!!
 
