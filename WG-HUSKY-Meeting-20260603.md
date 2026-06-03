@@ -1,7 +1,5 @@
 # Meeting Workgroup Husky (June 3rd, 2026, 08:30-09:00 CET)
 
-!!! DRAFT !!!
-
 ## Access:
 [Google Meet](https://meet.google.com/kid-dtrm-kmk)
 
