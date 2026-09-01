@@ -9,17 +9,16 @@
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Quentin Ligier (ahdis ag)
-* Clara Hochrainer (ELGA)
 * Dmytro Rud (IPF Developer, adesso)
+
+## Excused/Not available:
+* Clara Hochrainer (ELGA)
 * Carole Kaiser (eHealth Suisse)
 * Oliver Egger (ahdis)
 * Andreas Schuler (ELGA)
 * Tanja Reiterer (et-innovations)
 * Christoph Rieger (et-innovations)
 * Emanuel Reiterer (et-innovations)
-
-## Excused/Not available:
-
 
 ## Agenda
 * Strategic Info
@@ -29,28 +28,26 @@
 * Next Meeting
 
 ### Strategic Info
-IHE-Suisse wishes to have a closer contact to the using community. So CARA with Pedro will take over the lead especially to have more visibility and usage of HUSKY.
-
+Nothing new
 
 ### Status/Work in Progress
 #### Release
-* latest release v[3.3.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.3.0) - published April 27th, 2026
+* latest release v[3.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.4.0) - published July 15th, 2026
 * latest release v[3.2.1-OS4](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.1-OS4) - published November 20th 2025
 * latest release v[2.5.4](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.4) - published March 19th, 2026
 
 #### Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (14 open, 2 bug, 8 enhancement, 3 maintenance, 1 question)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (17 open, 3 bug, 9 enhancement, 4 maintenance, 1 question)
 * [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
 
 #### What is actually in work?
 * Integration Test Project: Updated, but still not always stable.
-* Work on eMed still in progress.
-* Maintenance: dependency updates done
-* Austria: Status of work has to be checked.
-* IPF release is out tagged 5.2
+* Work on eMed still in progress. Further work will be done from november 2026.
+* Work on CH-VACD implementation in progress, release for the DPAT.
+* IPF 5.3 since mid august is out.
 
 ### Next Release
-* Release 3.4.x: Not needed in the moment. May be done with release of IPF.
+* Release 3.5.x: with updates in vacd before DPAT in september.
 
 ### Varia
 
