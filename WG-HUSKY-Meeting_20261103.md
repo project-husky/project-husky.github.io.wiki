@@ -28,29 +28,29 @@
 * Next Meeting
 
 ### Strategic Info
-Nothing new
+Madate IHE Suisse for RALY GmbH is ending end december 2026.
+As long as there will be no other guidance and there is Time, RL will further contribute and support.
 
 ### Status/Work in Progress
 #### Release
-* latest release v[3.4.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.4.0) - published July 15th, 2026
+* latest release v[3.5.0](https://github.com/project-husky/husky/releases/tag/husky-api-3.5.0) - published October 28th, 2026
 * latest release v[3.2.1-OS4](https://github.com/project-husky/husky/releases/tag/husky-api-3.2.1-OS4) - published November 20th 2025
 * latest release v[2.5.4](https://github.com/project-husky/husky/releases/tag/husky-api-2.5.4) - published March 19th, 2026
 
 #### Issues:
-* [Husky Api Issues](https://github.com/project-husky/husky/issues) (17 open, 3 bug, 9 enhancement, 4 maintenance, 1 question)
-* [Integration Issues](https://github.com/project-husky/husky-integration-tests/issues) (3 open)
+* [Husky Api Issues](https://github.com/project-husky/husky/issues) (19 open, 3 bug, 9 enhancement, 6 maintenance, 1 question)
 
 #### What is actually in work?
-* Integration Test Project: Updated, but still not always stable.
 * Work on eMed still in progress. Further work will be done from november 2026.
-* Work on CH-VACD implementation in progress, release for the DPAT.
-* IPF 5.3 since mid august is out.
+* Work on CH-VACD Ballot 7 is done. Release 3.5.0
+* Splitting up pure FHIR and the IHE part into seperate repositories
 
 ### Next Release
-* Release 3.5.x: with updates in vacd before DPAT in september.
+* Release 3.5.x: with updates in emed ?
+* Release 6.0.0: with IPF6 and splitof FHIR part
 
 ### Varia
 
 
 ### Next Meeting
-* January xxx, 2027 (08:30-09:00 CET)
+* ??? 2027 ???
