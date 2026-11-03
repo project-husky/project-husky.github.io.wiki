@@ -9,6 +9,9 @@
 * Roeland Luykx (RALY GmbH)
 * Daniel VAZQUEZ RIVERA (HUG)
 * Quentin Ligier (ahdis ag)
+* Jamal Albadri (HUG)
+
+## Excused/Not available:
 * Dmytro Rud (IPF Developer, adesso)
 * Clara Hochrainer (ELGA)
 * Carole Kaiser (eHealth Suisse)
@@ -17,8 +20,6 @@
 * Tanja Reiterer (et-innovations)
 * Christoph Rieger (et-innovations)
 * Emanuel Reiterer (et-innovations)
-
-## Excused/Not available:
 
 ## Agenda
 * Strategic Info
@@ -44,6 +45,7 @@ As long as there will be no other guidance and there is Time, RL will further co
 * Work on eMed still in progress. Further work will be done from november 2026.
 * Work on CH-VACD Ballot 7 is done. Release 3.5.0
 * Splitting up pure FHIR and the IHE part into seperate repositories
+* Issue https://github.com/project-husky/husky/issues/384 XUA Validation should be checked. Also the issue https://github.com/project-husky/husky/issues/376 for STS has to be checked. Integration Tests are failing.
 
 ### Next Release
 * Release 3.5.x: with updates in emed ?
